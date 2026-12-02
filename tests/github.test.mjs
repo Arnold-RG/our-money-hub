@@ -1,7 +1,7 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
 import fs from "node:fs";
-import { refresh, makeClient, loadProjects, splitIssues, ciLabel, stalePart, GH_CACHE_KEY } from "../site/js/github.js";
+import { refresh, makeClient, loadProjects, splitIssues, ciLabel, stalePart, GH_CACHE_KEY, DETAIL_SCHEMA } from "../site/js/github.js";
 
 const hdr = (rem, reset = 1764720000) => ({ get: (k) => ({ "x-ratelimit-remaining": String(rem), "x-ratelimit-reset": String(reset) })[k.toLowerCase()] ?? null });
 const res = (body, status = 200, rem = 50) => ({ ok: status < 400, status, headers: hdr(rem), json: async () => body });
@@ -41,7 +41,7 @@ test("uses only the public /users endpoint, never /user/repos, never a token", a
 });
 
 test("new repos are detected and unchanged repos are not refetched", async () => {
-  const known = { a: { pushed_at: "2026-12-01T00:00:00Z", open_issues_count: 1, issues: [], pulls: [], commits: [], fetchedAt: new Date().toISOString() } };
+  const known = { a: { pushed_at: "2026-12-01T00:00:00Z", open_issues_count: 1, issues: [], pulls: [], commits: [], fetchedAt: new Date().toISOString(), schema: DETAIL_SCHEMA } };
   const gh = fakeGitHub([repo("a"), repo("brand-new")]);
   const out = await refresh({ client: makeClient(gh.fetchImpl), known });
   const urls = gh.calls.map((c) => c.url).join(" ");
@@ -87,5 +87,42 @@ test("issues and pull requests are split", () => {
 test("stale detection", () => {
   const r = { pushed_at: "x", open_issues_count: 0 };
   assert.deepEqual(stalePart(r, null), { commits: true, issues: false, ci: true });
-  assert.equal(stalePart(r, { pushed_at: "x", open_issues_count: 0, fetchedAt: new Date().toISOString() }).commits, false);
+  assert.equal(stalePart(r, { pushed_at: "x", open_issues_count: 0, fetchedAt: new Date().toISOString(), schema: DETAIL_SCHEMA }).commits, false);
+  // records from before authors were stored are refetched once
+  assert.equal(stalePart(r, { pushed_at: "x", open_issues_count: 0, fetchedAt: new Date().toISOString() }).commits, true);
+});
+
+import { displayAuthor, isBot, BOT_LABEL, slimCommits } from "../site/js/github.js";
+
+test("bot authors are shown only as 'automation'", () => {
+  for (const login of ["cursor[bot]", "github-actions[bot]", "dependabot[bot]", "Renovate[BOT]", "some-app[bot] "]) {
+    assert.ok(isBot(login), login);
+    assert.equal(displayAuthor({ login }), BOT_LABEL);
+  }
+  assert.equal(displayAuthor({ login: "copilot-swe", type: "Bot" }), BOT_LABEL);
+  assert.equal(displayAuthor(null, "dependabot[bot]"), BOT_LABEL);
+  assert.equal(displayAuthor({ login: "Arnold-RG", type: "User" }), "Arnold-RG");
+  assert.equal(displayAuthor({ login: "botanist" }), "botanist");
+  const [c] = slimCommits([{ sha: "abc1234567", author: { login: "cursor[bot]", avatar_url: "https://avatars.githubusercontent.com/in/1", html_url: "https://github.com/apps/cursor" }, commit: { message: "x", author: { name: "Cursor Agent" } } }]);
+  assert.equal(c.author, BOT_LABEL);
+  assert.ok(!JSON.stringify(c).includes("avatars") && !JSON.stringify(c).includes("/apps/"));
+});
+
+test("issues and pull requests by bots read 'automation'", () => {
+  const { pulls } = splitIssues([{ number: 3, title: "Bump x", pull_request: {}, user: { login: "dependabot[bot]", type: "Bot", avatar_url: "https://avatars.githubusercontent.com/in/29110" } }]);
+  assert.equal(pulls[0].author, BOT_LABEL);
+  assert.ok(!JSON.stringify(pulls).includes("avatar"));
+});
+
+test("snapshot never stores a bot login, avatar or author profile link", () => {
+  const text = fs.readFileSync(new URL("../site/data/projects.json", import.meta.url), "utf8");
+  assert.ok(!/\[bot\]/i.test(text), "no [bot] logins");
+  assert.ok(!/avatars\.githubusercontent|avatar_url|github\.com\/apps\//.test(text), "no avatars or app links");
+});
+
+test("the projects UI shows authors as plain text, never linked or pictured", () => {
+  const app = fs.readFileSync(new URL("../site/js/app.js", import.meta.url), "utf8");
+  assert.ok(!/avatar/i.test(app));
+  assert.ok(/authorText\(c\.author\)/.test(app));
+  assert.ok(!/href="\$\{[^}]*author/.test(app));
 });

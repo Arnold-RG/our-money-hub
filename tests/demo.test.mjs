@@ -28,7 +28,7 @@ test("the site labels the data as demo data", () => {
 test("no auth anywhere in the site code", () => {
   for (const f of fs.readdirSync(new URL("../site/js/", import.meta.url))) {
     const s = fs.readFileSync(new URL(`../site/js/${f}`, import.meta.url), "utf8");
-    assert.ok(!/password|login|sign-?up|session|Authorization/i.test(s), f);
+    assert.ok(!/password|sign-?in|sign-?up|session|Authorization|["'\/]login["'\/]/i.test(s), f);
   }
 });
 

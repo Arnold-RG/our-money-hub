@@ -5,7 +5,19 @@ export const GH_API = "https://api.github.com";
 export const GH_CACHE_KEY = "omh-gh-v1";
 export const LIST_TTL_MS = 10 * 60 * 1000;
 export const DETAIL_TTL_MS = 6 * 60 * 60 * 1000;
-export const RESERVE = 3; // leave a few calls for the visitor's other GitHub tabs
+export const RESERVE = 3;
+export const DETAIL_SCHEMA = 2; // 2: authors stored as display names, bots shown as "automation"
+export const BOT_LABEL = "automation";
+
+// Bots and automated accounts are never named, linked or pictured: they show as "automation".
+export function isBot(login, type) {
+  return type === "Bot" || /\[bot\]$/i.test(String(login || "").trim());
+}
+export function displayAuthor(user, fallbackName) {
+  const login = user?.login || null;
+  if (isBot(login, user?.type) || isBot(fallbackName)) return BOT_LABEL;
+  return login || (fallbackName ? String(fallbackName).slice(0, 60) : null);
+} // leave a few calls for the visitor's other GitHub tabs
 
 export class RateLimited extends Error {
   constructor(resetAt) {
@@ -65,7 +77,7 @@ export function splitIssues(items) {
   const issues = [];
   const pulls = [];
   for (const it of items || []) {
-    const slim = { number: it.number, title: it.title, html_url: it.html_url, created_at: it.created_at, draft: !!it.draft };
+    const slim = { number: it.number, title: it.title, html_url: it.html_url, created_at: it.created_at, draft: !!it.draft, author: displayAuthor(it.user) };
     if (it.pull_request) pulls.push(slim);
     else issues.push(slim);
   }
@@ -78,6 +90,7 @@ export function slimCommits(list) {
     message: (c.commit?.message || "").split("\n")[0].slice(0, 140),
     date: c.commit?.committer?.date || c.commit?.author?.date || null,
     html_url: c.html_url,
+    author: displayAuthor(c.author, c.commit?.author?.name),
   }));
 }
 
@@ -98,6 +111,7 @@ export function ciLabel(run) {
 // Which detail parts need fetching, given the fresh list entry and what we already have.
 export function stalePart(repo, prev, now = Date.now()) {
   if (!prev) return { commits: true, issues: repo.open_issues_count > 0, ci: true };
+  if (prev.schema !== DETAIL_SCHEMA) return { commits: true, issues: repo.open_issues_count > 0, ci: !prev.ci && !prev.fetchedAt };
   const old = !prev.fetchedAt || now - Date.parse(prev.fetchedAt) > DETAIL_TTL_MS;
   const pushed = prev.pushed_at !== repo.pushed_at;
   return {
@@ -130,6 +144,7 @@ export async function refresh({ client, known = {}, now = Date.now(), maxRepos =
         if (need.issues) Object.assign(rec, splitIssues(await client.get(`${base}/issues?state=open&per_page=20`)));
         if (need.ci) rec.ci = slimRun(await client.get(`${base}/actions/runs?per_page=1`));
         rec.fetchedAt = new Date(now).toISOString();
+        rec.schema = DETAIL_SCHEMA;
       } catch (e) {
         if (e instanceof RateLimited) limited = e;
         else rec.error = String(e.message || e);

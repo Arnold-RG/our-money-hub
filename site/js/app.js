@@ -1,6 +1,6 @@
 import { CURRENCIES, CURRENCY_NAMES, convert, format, formatCompact, decimals } from "./money.js";
 import { loadRates } from "./fx.js";
-import { loadProjects, ciLabel } from "./github.js";
+import { loadProjects, ciLabel, displayAuthor } from "./github.js";
 import { load, save, reset, nextId } from "./store.js";
 import { CATEGORIES } from "./demo-data.js";
 import { monthsBack, monthSummary, byCategory, budgetStatus, monthlyEquivalent, nextRenewal, goalStatus, netWorth } from "./calc.js";
@@ -445,6 +445,12 @@ function ghSummary() {
   })}</ul>`;
 }
 
+// Author as plain text only: no profile link and no picture. Bots (and any stored bot login) read "automation".
+function authorText(author) {
+  if (!author) return "";
+  return `${displayAuthor({ login: author })} · `;
+}
+
 function repoCard(r, d, isNew) {
   const ci = ciLabel(d.ci);
   const home = safeUrl(r.homepage);
@@ -459,9 +465,9 @@ function repoCard(r, d, isNew) {
     ${r.description ? h`<p class="muted">${r.description}</p>` : ""}
     <p class="repo-meta">${r.language || "—"} · pushed ${ago(r.pushed_at)} · ${pulls.length} open PR${pulls.length === 1 ? "" : "s"} · ${issues.length} open issue${issues.length === 1 ? "" : "s"}</p>
     ${home ? h`<a class="btn btn-small" href="${home}" rel="noopener" target="_blank">Open website</a>` : ""}
-    ${commits.length ? h`<h3>Latest commits</h3><ul class="commits">${commits.map((c) => h`<li><a href="${c.html_url}" rel="noopener" target="_blank"><code>${c.sha}</code> ${c.message}</a><small>${ago(c.date)}</small></li>`)}</ul>` : d.error ? h`<p class="muted">Details unavailable (${d.error}).</p>` : !d.fetchedAt ? h`<p class="muted">Details load when GitHub allows.</p>` : ""}
-    ${pulls.length ? h`<details><summary>Open pull requests (${pulls.length})</summary><ul class="commits">${pulls.slice(0, 8).map((p) => h`<li><a href="${p.html_url}" rel="noopener" target="_blank">#${p.number} ${p.title}</a>${p.draft ? h`<small>draft</small>` : ""}</li>`)}</ul></details>` : ""}
-    ${issues.length ? h`<details><summary>Open issues (${issues.length})</summary><ul class="commits">${issues.slice(0, 8).map((p) => h`<li><a href="${p.html_url}" rel="noopener" target="_blank">#${p.number} ${p.title}</a></li>`)}</ul></details>` : ""}
+    ${commits.length ? h`<h3>Latest commits</h3><ul class="commits">${commits.map((c) => h`<li><a href="${c.html_url}" rel="noopener" target="_blank"><code>${c.sha}</code> ${c.message}</a><small>${authorText(c.author)}${ago(c.date)}</small></li>`)}</ul>` : d.error ? h`<p class="muted">Details unavailable (${d.error}).</p>` : !d.fetchedAt ? h`<p class="muted">Details load when GitHub allows.</p>` : ""}
+    ${pulls.length ? h`<details><summary>Open pull requests (${pulls.length})</summary><ul class="commits">${pulls.slice(0, 8).map((p) => h`<li><a href="${p.html_url}" rel="noopener" target="_blank">#${p.number} ${p.title}</a><small>${authorText(p.author)}${p.draft ? "draft" : ago(p.created_at)}</small></li>`)}</ul></details>` : ""}
+    ${issues.length ? h`<details><summary>Open issues (${issues.length})</summary><ul class="commits">${issues.slice(0, 8).map((p) => h`<li><a href="${p.html_url}" rel="noopener" target="_blank">#${p.number} ${p.title}</a><small>${authorText(p.author)}${ago(p.created_at)}</small></li>`)}</ul></details>` : ""}
   </article>`;
 }
 
