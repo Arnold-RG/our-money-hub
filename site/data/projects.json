@@ -1,0 +1,1857 @@
+{
+ "user": "Arnold-RG",
+ "repos": [
+  {
+   "name": "Arnold-RG",
+   "full_name": "Arnold-RG/Arnold-RG",
+   "html_url": "https://github.com/Arnold-RG/Arnold-RG",
+   "homepage": "https://arnold-rg.github.io/Arnold-RG/",
+   "description": "Computer Engineer. Public profile for Arnold Rurangwa — software, Linux, IT support, and cybersecurity / SOC.",
+   "language": "HTML",
+   "fork": false,
+   "archived": false,
+   "default_branch": "main",
+   "open_issues_count": 5,
+   "stargazers_count": 0,
+   "pushed_at": "2026-12-02T15:08:31Z",
+   "updated_at": "2026-11-14T15:17:12Z"
+  },
+  {
+   "name": "worldshield-soc",
+   "full_name": "Arnold-RG/worldshield-soc",
+   "html_url": "https://github.com/Arnold-RG/worldshield-soc",
+   "homepage": "https://arnold-rg.github.io/worldshield-soc/",
+   "description": "WorldShield SOC: global cyber threat dashboard built from real public feeds, with an AI SOC analyst and automated ops",
+   "language": "Python",
+   "fork": false,
+   "archived": false,
+   "default_branch": "main",
+   "open_issues_count": 3,
+   "stargazers_count": 0,
+   "pushed_at": "2026-12-02T14:10:40Z",
+   "updated_at": "2026-11-13T00:41:21Z"
+  },
+  {
+   "name": "peakwise",
+   "full_name": "Arnold-RG/peakwise",
+   "html_url": "https://github.com/Arnold-RG/peakwise",
+   "homepage": "https://arnold-rg.github.io/peakwise/",
+   "description": "Name the molecule in your mass spectrum. LC-MS/MS peaks to SMILES, in the browser.",
+   "language": "Python",
+   "fork": false,
+   "archived": false,
+   "default_branch": "master",
+   "open_issues_count": 5,
+   "stargazers_count": 0,
+   "pushed_at": "2026-12-01T22:54:13Z",
+   "updated_at": "2026-11-13T00:39:19Z"
+  },
+  {
+   "name": "arnold-portfolio",
+   "full_name": "Arnold-RG/arnold-portfolio",
+   "html_url": "https://github.com/Arnold-RG/arnold-portfolio",
+   "homepage": "https://arnold-rg.github.io/arnold-portfolio/",
+   "description": "Engineering folio and resume for a computer engineer: software, cybersecurity, networks, and applied machine learning.",
+   "language": "HTML",
+   "fork": false,
+   "archived": false,
+   "default_branch": "main",
+   "open_issues_count": 2,
+   "stargazers_count": 0,
+   "pushed_at": "2026-12-01T01:46:10Z",
+   "updated_at": "2026-11-13T11:00:23Z"
+  },
+  {
+   "name": "STANS",
+   "full_name": "Arnold-RG/STANS",
+   "html_url": "https://github.com/Arnold-RG/STANS",
+   "homepage": "https://arnold-rg.github.io/STANS/",
+   "description": "Live OpenStreetMap traffic desk: Nominatim search, OSRM routing, GPS, weather, and Overpass points of interest.",
+   "language": "TypeScript",
+   "fork": false,
+   "archived": false,
+   "default_branch": "main",
+   "open_issues_count": 5,
+   "stargazers_count": 0,
+   "pushed_at": "2026-11-30T09:32:44Z",
+   "updated_at": "2026-11-13T00:39:17Z"
+  },
+  {
+   "name": "vaultguard-linux",
+   "full_name": "Arnold-RG/vaultguard-linux",
+   "html_url": "https://github.com/Arnold-RG/vaultguard-linux",
+   "homepage": null,
+   "description": "An advanced Linux backup and recovery system designed for Ubuntu, featuring automated backups, SHA-256 integrity verification, archive compression, retention management, secure file restoration, systemd scheduling, and automated testing.",
+   "language": "Python",
+   "fork": false,
+   "archived": false,
+   "default_branch": "main",
+   "open_issues_count": 0,
+   "stargazers_count": 0,
+   "pushed_at": "2026-11-30T00:18:21Z",
+   "updated_at": "2026-11-30T00:18:25Z"
+  },
+  {
+   "name": "fileops-linux",
+   "full_name": "Arnold-RG/fileops-linux",
+   "html_url": "https://github.com/Arnold-RG/fileops-linux",
+   "homepage": null,
+   "description": "An advanced Linux filesystem automation tool designed for Ubuntu, featuring intelligent file classification, automated organization, MIME-type detection, collision prevention, integrity verification, secure file handling, and systemd scheduling.",
+   "language": "Python",
+   "fork": false,
+   "archived": false,
+   "default_branch": "main",
+   "open_issues_count": 0,
+   "stargazers_count": 0,
+   "pushed_at": "2026-11-30T00:17:42Z",
+   "updated_at": "2026-11-30T00:17:46Z"
+  },
+  {
+   "name": "hamwe",
+   "full_name": "Arnold-RG/hamwe",
+   "html_url": "https://github.com/Arnold-RG/hamwe",
+   "homepage": "https://arnold-rg.github.io/hamwe/",
+   "description": "Hamwe Tourism plans full Rwanda tours for small groups, hosted from Kigali.",
+   "language": "TypeScript",
+   "fork": false,
+   "archived": false,
+   "default_branch": "main",
+   "open_issues_count": 5,
+   "stargazers_count": 0,
+   "pushed_at": "2026-11-27T20:45:02Z",
+   "updated_at": "2026-11-13T11:00:25Z"
+  },
+  {
+   "name": "2daymovie",
+   "full_name": "Arnold-RG/2daymovie",
+   "html_url": "https://github.com/Arnold-RG/2daymovie",
+   "homepage": "https://twodaymovie-site.onrender.com",
+   "description": "2DayMovie: a Netflix-style site to watch full movies, series, kids' shows, cartoons and nature documentaries free through official YouTube embeds, plus upcoming trailers.",
+   "language": "HTML",
+   "fork": false,
+   "archived": false,
+   "default_branch": "main",
+   "open_issues_count": 15,
+   "stargazers_count": 0,
+   "pushed_at": "2026-11-26T16:44:53Z",
+   "updated_at": "2026-11-21T00:45:00Z"
+  },
+  {
+   "name": "our-money-hub",
+   "full_name": "Arnold-RG/our-money-hub",
+   "html_url": "https://github.com/Arnold-RG/our-money-hub",
+   "homepage": "https://arnova-omh.onrender.com",
+   "description": null,
+   "language": "Python",
+   "fork": false,
+   "archived": false,
+   "default_branch": "main",
+   "open_issues_count": 0,
+   "stargazers_count": 0,
+   "pushed_at": "2026-11-25T22:08:04Z",
+   "updated_at": "2026-11-25T11:14:52Z"
+  },
+  {
+   "name": "ragi",
+   "full_name": "Arnold-RG/ragi",
+   "html_url": "https://github.com/Arnold-RG/ragi",
+   "homepage": "https://arnova-ragi.onrender.com",
+   "description": null,
+   "language": "Python",
+   "fork": false,
+   "archived": false,
+   "default_branch": "main",
+   "open_issues_count": 0,
+   "stargazers_count": 0,
+   "pushed_at": "2026-11-25T15:31:45Z",
+   "updated_at": "2026-11-25T11:14:50Z"
+  },
+  {
+   "name": "arnova-group",
+   "full_name": "Arnold-RG/arnova-group",
+   "html_url": "https://github.com/Arnold-RG/arnova-group",
+   "homepage": "https://arnold-rg.github.io/arnova-group/",
+   "description": "Websites, mobile apps, Google Maps profile and search visibility for businesses in Rwanda and Africa",
+   "language": "CSS",
+   "fork": false,
+   "archived": false,
+   "default_branch": "main",
+   "open_issues_count": 2,
+   "stargazers_count": 0,
+   "pushed_at": "2026-11-24T16:34:33Z",
+   "updated_at": "2026-11-24T16:33:58Z"
+  },
+  {
+   "name": "elvora",
+   "full_name": "Arnold-RG/elvora",
+   "html_url": "https://github.com/Arnold-RG/elvora",
+   "homepage": "https://arnold-rg.github.io/elvora/",
+   "description": "On-device AI health coach for food, training, hydration, and recovery. Flutter — iOS, Android, and web.",
+   "language": "Dart",
+   "fork": false,
+   "archived": false,
+   "default_branch": "main",
+   "open_issues_count": 9,
+   "stargazers_count": 0,
+   "pushed_at": "2026-11-21T12:02:36Z",
+   "updated_at": "2026-11-13T10:25:02Z"
+  },
+  {
+   "name": "kingdom-life-krakow",
+   "full_name": "Arnold-RG/kingdom-life-krakow",
+   "html_url": "https://github.com/Arnold-RG/kingdom-life-krakow",
+   "homepage": "https://arnold-rg.github.io/kingdom-life-krakow/",
+   "description": "Public English church website for Kingdom Life Krakow. Sunday 12:00 at Hotel Centrum. Open to any browser.",
+   "language": "HTML",
+   "fork": false,
+   "archived": false,
+   "default_branch": "main",
+   "open_issues_count": 4,
+   "stargazers_count": 0,
+   "pushed_at": "2026-11-20T01:00:05Z",
+   "updated_at": "2026-10-15T22:27:56Z"
+  },
+  {
+   "name": "log-analyzer",
+   "full_name": "Arnold-RG/log-analyzer",
+   "html_url": "https://github.com/Arnold-RG/log-analyzer",
+   "homepage": null,
+   "description": "Find failed logons, brute force, lockouts, admin-group changes and sudo misuse in Windows Security logs and Linux auth logs",
+   "language": "Shell",
+   "fork": false,
+   "archived": false,
+   "default_branch": "main",
+   "open_issues_count": 2,
+   "stargazers_count": 2,
+   "pushed_at": "2026-11-20T00:59:39Z",
+   "updated_at": "2026-11-17T16:05:32Z"
+  },
+  {
+   "name": "security-hardening-checker",
+   "full_name": "Arnold-RG/security-hardening-checker",
+   "html_url": "https://github.com/Arnold-RG/security-hardening-checker",
+   "homepage": null,
+   "description": "Read-only Windows and Linux security hardening audits with PASS/WARN/FAIL results, score and exit codes",
+   "language": "Shell",
+   "fork": false,
+   "archived": false,
+   "default_branch": "main",
+   "open_issues_count": 2,
+   "stargazers_count": 0,
+   "pushed_at": "2026-11-20T00:59:37Z",
+   "updated_at": "2026-11-14T13:01:05Z"
+  },
+  {
+   "name": "network-monitor",
+   "full_name": "Arnold-RG/network-monitor",
+   "html_url": "https://github.com/Arnold-RG/network-monitor",
+   "homepage": null,
+   "description": "Detect new devices joining your local network (ARP + ping sweep, known-devices baseline, logging and alerts) - PowerShell and bash",
+   "language": "PowerShell",
+   "fork": false,
+   "archived": false,
+   "default_branch": "main",
+   "open_issues_count": 2,
+   "stargazers_count": 0,
+   "pushed_at": "2026-11-20T00:59:35Z",
+   "updated_at": "2026-11-14T13:01:02Z"
+  },
+  {
+   "name": "port-scanner",
+   "full_name": "Arnold-RG/port-scanner",
+   "html_url": "https://github.com/Arnold-RG/port-scanner",
+   "homepage": null,
+   "description": "TCP connect port scanner for hosts, IP ranges and CIDR blocks with banner grabbing and CSV/JSON output - PowerShell and bash",
+   "language": "Shell",
+   "fork": false,
+   "archived": false,
+   "default_branch": "main",
+   "open_issues_count": 2,
+   "stargazers_count": 0,
+   "pushed_at": "2026-11-20T00:59:33Z",
+   "updated_at": "2026-11-14T13:01:00Z"
+  },
+  {
+   "name": "network-scanner",
+   "full_name": "Arnold-RG/network-scanner",
+   "html_url": "https://github.com/Arnold-RG/network-scanner",
+   "homepage": null,
+   "description": "Discover live hosts on a local IPv4 subnet (ping sweep, reverse DNS, common-port check) in PowerShell and bash, plus a Cisco Packet Tracer VLAN/DHCP lab",
+   "language": "Shell",
+   "fork": false,
+   "archived": false,
+   "default_branch": "main",
+   "open_issues_count": 3,
+   "stargazers_count": 0,
+   "pushed_at": "2026-11-20T00:59:32Z",
+   "updated_at": "2026-11-14T13:00:57Z"
+  },
+  {
+   "name": "Boutique-la-difference",
+   "full_name": "Arnold-RG/Boutique-la-difference",
+   "html_url": "https://github.com/Arnold-RG/Boutique-la-difference",
+   "homepage": "https://arnold-rg.github.io/Boutique-la-difference/",
+   "description": "Neighborhood supermarket storefront in Zindiro, Kigali — food, drinks, electronics, home goods, tools, and body products. Public shop on GitHub Pages; no customer account.",
+   "language": "JavaScript",
+   "fork": false,
+   "archived": false,
+   "default_branch": "main",
+   "open_issues_count": 3,
+   "stargazers_count": 0,
+   "pushed_at": "2026-11-19T14:04:59Z",
+   "updated_at": "2026-11-13T10:21:12Z"
+  },
+  {
+   "name": "AbroadCost",
+   "full_name": "Arnold-RG/AbroadCost",
+   "html_url": "https://github.com/Arnold-RG/AbroadCost",
+   "homepage": "https://arnold-rg.github.io/AbroadCost/",
+   "description": "Country budget planner for 195 countries: living costs, travel budgets, and salaries.",
+   "language": "JavaScript",
+   "fork": false,
+   "archived": false,
+   "default_branch": "main",
+   "open_issues_count": 3,
+   "stargazers_count": 0,
+   "pushed_at": "2026-11-19T13:20:07Z",
+   "updated_at": "2026-11-13T00:39:18Z"
+  },
+  {
+   "name": "study-atlas",
+   "full_name": "Arnold-RG/study-atlas",
+   "html_url": "https://github.com/Arnold-RG/study-atlas",
+   "homepage": "https://arnold-rg.github.io/study-atlas/",
+   "description": "Study curriculum for AI and data science: 10 stages, quizzes, tests, and original projects aligned to roadmap.sh.",
+   "language": "Python",
+   "fork": false,
+   "archived": false,
+   "default_branch": "main",
+   "open_issues_count": 7,
+   "stargazers_count": 1,
+   "pushed_at": "2026-11-19T13:18:25Z",
+   "updated_at": "2026-11-18T11:28:22Z"
+  }
+ ],
+ "details": {
+  "Arnold-RG": {
+   "pushed_at": "2026-12-02T15:08:31Z",
+   "open_issues_count": 5,
+   "commits": [
+    {
+     "sha": "8fcf597",
+     "message": "Update repository index",
+     "date": "2026-12-02T15:08:29Z",
+     "html_url": "https://github.com/Arnold-RG/Arnold-RG/commit/8fcf5974df44834d04bc4f92659752dce4a65868"
+    },
+    {
+     "sha": "ae8753b",
+     "message": "Update repository index",
+     "date": "2026-12-01T16:04:52Z",
+     "html_url": "https://github.com/Arnold-RG/Arnold-RG/commit/ae8753bb63fec1d63b5b8634a0032dadd027a408"
+    },
+    {
+     "sha": "871f8e3",
+     "message": "Update repository index",
+     "date": "2026-11-30T22:34:11Z",
+     "html_url": "https://github.com/Arnold-RG/Arnold-RG/commit/871f8e3b4b37e47f0a6cb454b993b801640108cf"
+    },
+    {
+     "sha": "ac4da5d",
+     "message": "Update repository index",
+     "date": "2026-11-30T08:27:09Z",
+     "html_url": "https://github.com/Arnold-RG/Arnold-RG/commit/ac4da5d947cc2b3ef73ce1db8594651187bbe8d8"
+    },
+    {
+     "sha": "8341e41",
+     "message": "Update repository index",
+     "date": "2026-11-30T00:13:57Z",
+     "html_url": "https://github.com/Arnold-RG/Arnold-RG/commit/8341e41c94979d15583c6a6f4a031a95ec3427f9"
+    }
+   ],
+   "issues": [],
+   "pulls": [
+    {
+     "number": 11,
+     "title": "Security standard: risk-based controls for all 22 repositories and new projects",
+     "html_url": "https://github.com/Arnold-RG/Arnold-RG/pull/11",
+     "created_at": "2026-11-20T01:01:48Z",
+     "draft": true
+    },
+    {
+     "number": 10,
+     "title": "Policy: risk-based security controls for all owned repositories",
+     "html_url": "https://github.com/Arnold-RG/Arnold-RG/pull/10",
+     "created_at": "2026-11-20T00:57:05Z",
+     "draft": true
+    },
+    {
+     "number": 9,
+     "title": "Add global Rederive setup for all Arnold-RG repositories",
+     "html_url": "https://github.com/Arnold-RG/Arnold-RG/pull/9",
+     "created_at": "2026-11-20T00:34:33Z",
+     "draft": true
+    },
+    {
+     "number": 8,
+     "title": "Bump actions/setup-python from 5 to 7",
+     "html_url": "https://github.com/Arnold-RG/Arnold-RG/pull/8",
+     "created_at": "2026-11-19T13:17:29Z",
+     "draft": false
+    },
+    {
+     "number": 7,
+     "title": "Bump actions/checkout from 4 to 7",
+     "html_url": "https://github.com/Arnold-RG/Arnold-RG/pull/7",
+     "created_at": "2026-11-19T13:17:25Z",
+     "draft": false
+    }
+   ],
+   "ci": {
+    "name": "pages build and deployment",
+    "status": "completed",
+    "conclusion": "success",
+    "html_url": "https://github.com/Arnold-RG/Arnold-RG/actions/runs/46910955207",
+    "created_at": "2026-12-02T15:08:33Z",
+    "branch": "main"
+   },
+   "fetchedAt": "2026-12-02T21:50:22.948Z"
+  },
+  "worldshield-soc": {
+   "pushed_at": "2026-12-02T14:10:40Z",
+   "open_issues_count": 3,
+   "commits": [
+    {
+     "sha": "da3b071",
+     "message": "Update the public feed cache and SOC report",
+     "date": "2026-12-02T14:10:38Z",
+     "html_url": "https://github.com/Arnold-RG/worldshield-soc/commit/da3b07156e615e9a82ec0f91331d6f7a4a30244a"
+    },
+    {
+     "sha": "362beaa",
+     "message": "Update the public feed cache and SOC report",
+     "date": "2026-12-01T16:40:47Z",
+     "html_url": "https://github.com/Arnold-RG/worldshield-soc/commit/362beaa6a13050bedacc948a53eabe2cbfdb302c"
+    },
+    {
+     "sha": "9b3f958",
+     "message": "Update the public feed cache and SOC report",
+     "date": "2026-12-01T00:23:50Z",
+     "html_url": "https://github.com/Arnold-RG/worldshield-soc/commit/9b3f95813e4147cce794f062ebab686ba0d39bc6"
+    },
+    {
+     "sha": "c4d78f1",
+     "message": "Update the public feed cache and SOC report",
+     "date": "2026-11-30T11:44:31Z",
+     "html_url": "https://github.com/Arnold-RG/worldshield-soc/commit/c4d78f1fbefe9a5770d586d7a88e3c26f1c66473"
+    },
+    {
+     "sha": "15488a0",
+     "message": "Update the public feed cache and SOC report",
+     "date": "2026-11-30T02:14:08Z",
+     "html_url": "https://github.com/Arnold-RG/worldshield-soc/commit/15488a064621130d8371bf96dd78f1a945129095"
+    }
+   ],
+   "issues": [],
+   "pulls": [
+    {
+     "number": 15,
+     "title": "security: require draft review for generated SOC updates",
+     "html_url": "https://github.com/Arnold-RG/worldshield-soc/pull/15",
+     "created_at": "2026-11-23T07:24:22Z",
+     "draft": true
+    },
+    {
+     "number": 14,
+     "title": "chore(deps): bump actions/deploy-pages from 4 to 5",
+     "html_url": "https://github.com/Arnold-RG/worldshield-soc/pull/14",
+     "created_at": "2026-11-19T13:17:10Z",
+     "draft": false
+    },
+    {
+     "number": 13,
+     "title": "chore(deps): bump actions/upload-pages-artifact from 3 to 5",
+     "html_url": "https://github.com/Arnold-RG/worldshield-soc/pull/13",
+     "created_at": "2026-11-19T13:17:07Z",
+     "draft": false
+    }
+   ],
+   "ci": {
+    "name": "Push on main",
+    "status": "completed",
+    "conclusion": "success",
+    "html_url": "https://github.com/Arnold-RG/worldshield-soc/actions/runs/46899593770",
+    "created_at": "2026-12-02T14:10:42Z",
+    "branch": "main"
+   },
+   "fetchedAt": "2026-12-02T21:50:22.948Z"
+  },
+  "peakwise": {
+   "pushed_at": "2026-12-01T22:54:13Z",
+   "open_issues_count": 5,
+   "commits": [
+    {
+     "sha": "512feee",
+     "message": "Implement real CI build, tests and production dependency checks",
+     "date": "2026-11-19T13:20:38Z",
+     "html_url": "https://github.com/Arnold-RG/peakwise/commit/512feeefa7eb5b5ddd75a2c55152a36e61097de2"
+    },
+    {
+     "sha": "cb37923",
+     "message": "Remove unimplemented roadmap prose from README",
+     "date": "2026-11-19T13:18:44Z",
+     "html_url": "https://github.com/Arnold-RG/peakwise/commit/cb379231ea8ce704a754564af4528fb679b82103"
+    },
+    {
+     "sha": "dbdf7be",
+     "message": "Document project architecture, development, security, CI/CD and roadmap",
+     "date": "2026-11-19T13:06:05Z",
+     "html_url": "https://github.com/Arnold-RG/peakwise/commit/dbdf7be831619db03cbdcfce53ea50156d5bbdda"
+    },
+    {
+     "sha": "86f6eb8",
+     "message": "chore: establish fresh project snapshot",
+     "date": "2026-11-19T01:12:12Z",
+     "html_url": "https://github.com/Arnold-RG/peakwise/commit/86f6eb875495db6417b552b6bd435f5f7026be1c"
+    }
+   ],
+   "issues": [],
+   "pulls": [
+    {
+     "number": 25,
+     "title": "Bump actions/setup-python from 5 to 7",
+     "html_url": "https://github.com/Arnold-RG/peakwise/pull/25",
+     "created_at": "2026-12-01T22:54:15Z",
+     "draft": false
+    },
+    {
+     "number": 24,
+     "title": "Bump vite from 8.3.0 to 8.3.8 in /frontend",
+     "html_url": "https://github.com/Arnold-RG/peakwise/pull/24",
+     "created_at": "2026-11-19T22:35:32Z",
+     "draft": false
+    },
+    {
+     "number": 23,
+     "title": "Bump autoprefixer from 10.6.1 to 10.6.2 in /frontend",
+     "html_url": "https://github.com/Arnold-RG/peakwise/pull/23",
+     "created_at": "2026-11-19T22:35:22Z",
+     "draft": false
+    },
+    {
+     "number": 22,
+     "title": "Bump axios from 1.20.0 to 1.21.1 in /frontend",
+     "html_url": "https://github.com/Arnold-RG/peakwise/pull/22",
+     "created_at": "2026-11-19T22:35:15Z",
+     "draft": false
+    },
+    {
+     "number": 21,
+     "title": "Bump fastapi from 0.115.6 to 0.163.1",
+     "html_url": "https://github.com/Arnold-RG/peakwise/pull/21",
+     "created_at": "2026-11-19T22:35:05Z",
+     "draft": false
+    }
+   ],
+   "ci": {
+    "name": "Scientific API regression tests",
+    "status": "completed",
+    "conclusion": "success",
+    "html_url": "https://github.com/Arnold-RG/peakwise/actions/runs/46764561000",
+    "created_at": "2026-12-01T22:54:21Z",
+    "branch": "dependabot/github_actions/actions/setup-python-7"
+   },
+   "fetchedAt": "2026-12-02T21:50:22.948Z"
+  },
+  "arnold-portfolio": {
+   "pushed_at": "2026-12-01T01:46:10Z",
+   "open_issues_count": 2,
+   "commits": [
+    {
+     "sha": "e4b56b9",
+     "message": "Remove public CV files and portfolio resume links",
+     "date": "2026-11-28T14:26:45Z",
+     "html_url": "https://github.com/Arnold-RG/arnold-portfolio/commit/e4b56b9c193d38f86ecc0ff8995677c719315cab"
+    },
+    {
+     "sha": "2d5882d",
+     "message": "What's new: Point Arnova Group Agency portfolio links to the new repository and site.",
+     "date": "2026-11-24T20:15:37Z",
+     "html_url": "https://github.com/Arnold-RG/arnold-portfolio/commit/2d5882d6d1f937757480820310aa1ae53886d31d"
+    },
+    {
+     "sha": "b57923f",
+     "message": "fix: update Vira links to Arnova Group Agency after repo rename",
+     "date": "2026-11-20T23:41:47Z",
+     "html_url": "https://github.com/Arnold-RG/arnold-portfolio/commit/b57923fc42ad1e8a72714de9d46f8fd320f7843e"
+    },
+    {
+     "sha": "64820b2",
+     "message": "design: polished responsive portfolio footer with projects, social and agency links",
+     "date": "2026-11-19T16:38:52Z",
+     "html_url": "https://github.com/Arnold-RG/arnold-portfolio/commit/64820b292f86630a2b3780210788d9bbff64457f"
+    },
+    {
+     "sha": "8a8ff3b",
+     "message": "fix: rebuild skills as responsive cards and experience as readable full-width timeline",
+     "date": "2026-11-19T14:51:36Z",
+     "html_url": "https://github.com/Arnold-RG/arnold-portfolio/commit/8a8ff3bd579a64178f3e602c98a5237accc1115c"
+    }
+   ],
+   "issues": [],
+   "pulls": [
+    {
+     "number": 12,
+     "title": "chore(deps): bump actions/setup-python from 5 to 7",
+     "html_url": "https://github.com/Arnold-RG/arnold-portfolio/pull/12",
+     "created_at": "2026-12-01T01:46:11Z",
+     "draft": false
+    },
+    {
+     "number": 11,
+     "title": "chore(deps): bump actions/setup-node from 4 to 7",
+     "html_url": "https://github.com/Arnold-RG/arnold-portfolio/pull/11",
+     "created_at": "2026-12-01T01:46:07Z",
+     "draft": false
+    }
+   ],
+   "ci": {
+    "name": "Static website quality",
+    "status": "completed",
+    "conclusion": "success",
+    "html_url": "https://github.com/Arnold-RG/arnold-portfolio/actions/runs/46555967615",
+    "created_at": "2026-12-01T01:46:18Z",
+    "branch": "dependabot/github_actions/actions/setup-python-7"
+   },
+   "fetchedAt": "2026-12-02T21:50:22.948Z"
+  },
+  "STANS": {
+   "pushed_at": "2026-11-30T09:32:44Z",
+   "open_issues_count": 5,
+   "commits": [
+    {
+     "sha": "023fe95",
+     "message": "Replace unsafe TypeScript any and lint errors with typed, validated code",
+     "date": "2026-11-19T13:31:08Z",
+     "html_url": "https://github.com/Arnold-RG/STANS/commit/023fe951de6b4e50ebe2c83716a27de13cfadc84"
+    },
+    {
+     "sha": "1beafe4",
+     "message": "Replace unsafe TypeScript any and lint errors with typed, validated code",
+     "date": "2026-11-19T13:31:05Z",
+     "html_url": "https://github.com/Arnold-RG/STANS/commit/1beafe4c7f4d033d13932864e3f92eef28ac937a"
+    },
+    {
+     "sha": "4e80e10",
+     "message": "Replace unsafe TypeScript any and lint errors with typed, validated code",
+     "date": "2026-11-19T13:31:01Z",
+     "html_url": "https://github.com/Arnold-RG/STANS/commit/4e80e102b10e871faea0cb82c6d77e9e2885002a"
+    },
+    {
+     "sha": "ba07bdb",
+     "message": "Replace unsafe TypeScript any and lint errors with typed, validated code",
+     "date": "2026-11-19T13:30:58Z",
+     "html_url": "https://github.com/Arnold-RG/STANS/commit/ba07bdbdf2f9bcc43e4b9a82cb35028703d70af1"
+    },
+    {
+     "sha": "978bd0c",
+     "message": "Replace unsafe TypeScript any and lint errors with typed, validated code",
+     "date": "2026-11-19T13:30:54Z",
+     "html_url": "https://github.com/Arnold-RG/STANS/commit/978bd0ce0449551262d420c42804e77a568852d8"
+    }
+   ],
+   "issues": [
+    {
+     "number": 10,
+     "title": "Migrate to Tailwind 4 to drop vulnerable braces",
+     "html_url": "https://github.com/Arnold-RG/STANS/issues/10",
+     "created_at": "2026-10-17T22:20:48Z",
+     "draft": false
+    }
+   ],
+   "pulls": [
+    {
+     "number": 17,
+     "title": "Bump the production-dependencies group with 37 updates",
+     "html_url": "https://github.com/Arnold-RG/STANS/pull/17",
+     "created_at": "2026-11-30T09:32:45Z",
+     "draft": false
+    },
+    {
+     "number": 16,
+     "title": "Bump the development-dependencies group across 1 directory with 12 updates",
+     "html_url": "https://github.com/Arnold-RG/STANS/pull/16",
+     "created_at": "2026-11-30T09:31:08Z",
+     "draft": false
+    },
+    {
+     "number": 14,
+     "title": "chore(deps): bump docker/build-push-action from 6 to 7",
+     "html_url": "https://github.com/Arnold-RG/STANS/pull/14",
+     "created_at": "2026-11-19T01:45:07Z",
+     "draft": false
+    },
+    {
+     "number": 13,
+     "title": "Bump github/codeql-action from 3 to 4",
+     "html_url": "https://github.com/Arnold-RG/STANS/pull/13",
+     "created_at": "2026-11-19T01:45:04Z",
+     "draft": false
+    }
+   ],
+   "ci": {
+    "name": "Security Audit",
+    "status": "completed",
+    "conclusion": "failure",
+    "html_url": "https://github.com/Arnold-RG/STANS/actions/runs/46511097185",
+    "created_at": "2026-11-30T20:54:42Z",
+    "branch": "main"
+   },
+   "fetchedAt": "2026-12-02T21:50:22.948Z"
+  },
+  "vaultguard-linux": {
+   "pushed_at": "2026-11-30T00:18:21Z",
+   "open_issues_count": 0,
+   "issues": [],
+   "pulls": [],
+   "commits": [
+    {
+     "sha": "c211165",
+     "message": "Implement verified Linux backup and recovery utility",
+     "date": "2026-11-30T00:18:19Z",
+     "html_url": "https://github.com/Arnold-RG/vaultguard-linux/commit/c2111656ffdb7f6d0c60ae9fa1f5407bcdf37309"
+    },
+    {
+     "sha": "fea99dc",
+     "message": "Initial commit",
+     "date": "2026-11-30T00:10:29Z",
+     "html_url": "https://github.com/Arnold-RG/vaultguard-linux/commit/fea99dcafb3b2e8f1a503883b782136b25ce8c53"
+    }
+   ],
+   "ci": {
+    "name": "Ubuntu integration tests",
+    "status": "completed",
+    "conclusion": "success",
+    "html_url": "https://github.com/Arnold-RG/vaultguard-linux/actions/runs/46328096701",
+    "created_at": "2026-11-30T00:18:25Z",
+    "branch": "main"
+   },
+   "fetchedAt": "2026-12-02T21:50:22.948Z"
+  },
+  "fileops-linux": {
+   "pushed_at": "2026-11-30T00:17:42Z",
+   "open_issues_count": 0,
+   "issues": [],
+   "pulls": [],
+   "commits": [
+    {
+     "sha": "e5b737e",
+     "message": "Implement Linux filesystem organization utility",
+     "date": "2026-11-30T00:17:40Z",
+     "html_url": "https://github.com/Arnold-RG/fileops-linux/commit/e5b737eaadeb9aa599f6986ebc2c3c143fab575e"
+    },
+    {
+     "sha": "f23b7d5",
+     "message": "Initial commit",
+     "date": "2026-11-30T00:11:44Z",
+     "html_url": "https://github.com/Arnold-RG/fileops-linux/commit/f23b7d56e4166b569fcda5311ab30c6956733108"
+    }
+   ],
+   "ci": {
+    "name": "Ubuntu integration tests",
+    "status": "completed",
+    "conclusion": "success",
+    "html_url": "https://github.com/Arnold-RG/fileops-linux/actions/runs/46328033880",
+    "created_at": "2026-11-30T00:17:48Z",
+    "branch": "main"
+   },
+   "fetchedAt": "2026-12-02T21:50:22.948Z"
+  },
+  "hamwe": {
+   "pushed_at": "2026-11-27T20:45:02Z",
+   "open_issues_count": 5,
+   "commits": [
+    {
+     "sha": "435720f",
+     "message": "Remove planning-only roadmap; prioritize implemented changes",
+     "date": "2026-11-19T13:19:23Z",
+     "html_url": "https://github.com/Arnold-RG/hamwe/commit/435720ffad64147553467f1ee25929732444cbc4"
+    },
+    {
+     "sha": "947cebd",
+     "message": "Add detailed README for architecture, safe setup, quality and operations",
+     "date": "2026-11-19T13:07:32Z",
+     "html_url": "https://github.com/Arnold-RG/hamwe/commit/947cebd6e1153114c4ad271635a4b799a9dc1072"
+    },
+    {
+     "sha": "3ce27c8",
+     "message": "Check Hamwe frontend compilation on Linux Windows macOS and document mobile support",
+     "date": "2026-11-19T11:39:08Z",
+     "html_url": "https://github.com/Arnold-RG/hamwe/commit/3ce27c84dc36e430b608ec2417a63cc9fc3d8c41"
+    },
+    {
+     "sha": "cf70f86",
+     "message": "Remove private brand mention from Hamwe stylesheet to satisfy publication gate",
+     "date": "2026-11-19T11:38:37Z",
+     "html_url": "https://github.com/Arnold-RG/hamwe/commit/cf70f86f977e2093c961d24df42fd61335de87f6"
+    },
+    {
+     "sha": "2f701b6",
+     "message": "Make Hamwe travel visual identity distinct with lake blue coral and sunrise palette",
+     "date": "2026-11-19T11:35:49Z",
+     "html_url": "https://github.com/Arnold-RG/hamwe/commit/2f701b6cad70cdeac1e5943c2f6d54d43dfa874e"
+    }
+   ],
+   "issues": [],
+   "pulls": [
+    {
+     "number": 15,
+     "title": "Bump react-router-dom from 7.18.3 to 7.18.7",
+     "html_url": "https://github.com/Arnold-RG/hamwe/pull/15",
+     "created_at": "2026-11-27T20:45:03Z",
+     "draft": false
+    },
+    {
+     "number": 14,
+     "title": "Bump vite from 7.3.6 to 8.3.8",
+     "html_url": "https://github.com/Arnold-RG/hamwe/pull/14",
+     "created_at": "2026-11-20T20:45:24Z",
+     "draft": false
+    },
+    {
+     "number": 13,
+     "title": "Bump react-dom from 19.3.0 to 19.3.1",
+     "html_url": "https://github.com/Arnold-RG/hamwe/pull/13",
+     "created_at": "2026-11-20T20:45:14Z",
+     "draft": false
+    },
+    {
+     "number": 12,
+     "title": "Bump actions/setup-node from 4 to 7",
+     "html_url": "https://github.com/Arnold-RG/hamwe/pull/12",
+     "created_at": "2026-11-20T20:45:00Z",
+     "draft": false
+    },
+    {
+     "number": 11,
+     "title": "Bump actions/checkout from 4 to 7",
+     "html_url": "https://github.com/Arnold-RG/hamwe/pull/11",
+     "created_at": "2026-11-20T20:44:58Z",
+     "draft": false
+    }
+   ],
+   "ci": {
+    "name": "Cross-platform frontend compilation",
+    "status": "completed",
+    "conclusion": "success",
+    "html_url": "https://github.com/Arnold-RG/hamwe/actions/runs/46065745820",
+    "created_at": "2026-11-27T20:45:09Z",
+    "branch": "dependabot/npm_and_yarn/react-router-dom-7.18.7"
+   },
+   "fetchedAt": "2026-12-02T21:50:22.948Z"
+  },
+  "2daymovie": {
+   "pushed_at": "2026-11-26T16:44:53Z",
+   "open_issues_count": 15,
+   "commits": [
+    {
+     "sha": "9088c81",
+     "message": "Merge pull request #41 from Arnold-RG/fix/mobile-hero-cls",
+     "date": "2026-11-21T10:57:04Z",
+     "html_url": "https://github.com/Arnold-RG/2daymovie/commit/9088c81b4dbc41e59983e4930d0b639e10b58abd"
+    },
+    {
+     "sha": "bece11b",
+     "message": "Hero: one keyboard Pause/Mute, proxies in the banner, cancel timers on park",
+     "date": "2026-11-21T02:41:23Z",
+     "html_url": "https://github.com/Arnold-RG/2daymovie/commit/bece11bc27d1ef41aaf2e1393d67d71f8ac5d954"
+    },
+    {
+     "sha": "efcd0cc",
+     "message": "Hero: show the trailer on the first real time advance, stop after one dead cycle",
+     "date": "2026-11-21T02:25:49Z",
+     "html_url": "https://github.com/Arnold-RG/2daymovie/commit/efcd0cca37924f96019b035f958a89d7c188c3ed"
+    },
+    {
+     "sha": "d14e542",
+     "message": "Desktop hero: play trailers under reduced motion, skip unplayable ones",
+     "date": "2026-11-21T02:03:10Z",
+     "html_url": "https://github.com/Arnold-RG/2daymovie/commit/d14e542c1e3b6840bdb0c60bd240006100cb0dc2"
+    },
+    {
+     "sha": "c76bdba",
+     "message": "Phone first screen: no layout shift, earlier hero poster",
+     "date": "2026-11-21T01:42:04Z",
+     "html_url": "https://github.com/Arnold-RG/2daymovie/commit/c76bdbabb222832923305cb81fe07fe1cbd3bc2c"
+    }
+   ],
+   "issues": [
+    {
+     "number": 33,
+     "title": "[Harold / security & QA] Audit Flask, embedded media, CI and release safety",
+     "html_url": "https://github.com/Arnold-RG/2daymovie/issues/33",
+     "created_at": "2026-11-20T21:11:32Z",
+     "draft": false
+    },
+    {
+     "number": 32,
+     "title": "[Elvora / discovery] Research movie catalog, official trailers and Dec 2026–Mar 2027 releases",
+     "html_url": "https://github.com/Arnold-RG/2daymovie/issues/32",
+     "created_at": "2026-11-20T21:11:30Z",
+     "draft": false
+    },
+    {
+     "number": 31,
+     "title": "[Forge / engineering] Rebuild responsive cinema UX and in-page playback",
+     "html_url": "https://github.com/Arnold-RG/2daymovie/issues/31",
+     "created_at": "2026-11-20T21:11:29Z",
+     "draft": false
+    },
+    {
+     "number": 30,
+     "title": "[Jarvis / coordination] Integrate and review Today Movies rebuild",
+     "html_url": "https://github.com/Arnold-RG/2daymovie/issues/30",
+     "created_at": "2026-11-20T21:11:27Z",
+     "draft": false
+    }
+   ],
+   "pulls": [
+    {
+     "number": 45,
+     "title": "Bump actions/upload-pages-artifact from 3.0.1 to 5.0.0",
+     "html_url": "https://github.com/Arnold-RG/2daymovie/pull/45",
+     "created_at": "2026-11-26T16:44:55Z",
+     "draft": false
+    },
+    {
+     "number": 44,
+     "title": "Bump actions/setup-python from 5.6.0 to 7.1.0",
+     "html_url": "https://github.com/Arnold-RG/2daymovie/pull/44",
+     "created_at": "2026-11-26T16:44:52Z",
+     "draft": false
+    },
+    {
+     "number": 43,
+     "title": "Bump actions/deploy-pages from 4.0.5 to 5.0.1",
+     "html_url": "https://github.com/Arnold-RG/2daymovie/pull/43",
+     "created_at": "2026-11-26T16:44:48Z",
+     "draft": false
+    },
+    {
+     "number": 42,
+     "title": "Bump actions/checkout from 4.4.0 to 7.0.1",
+     "html_url": "https://github.com/Arnold-RG/2daymovie/pull/42",
+     "created_at": "2026-11-26T16:44:45Z",
+     "draft": false
+    },
+    {
+     "number": 36,
+     "title": "Hero carousel: clip-length timing, sound toggle, brightness, reduced motion",
+     "html_url": "https://github.com/Arnold-RG/2daymovie/pull/36",
+     "created_at": "2026-11-20T21:44:44Z",
+     "draft": false
+    },
+    {
+     "number": 34,
+     "title": "WIP: Today Movies cinematic rebuild, release radar and safer embeds",
+     "html_url": "https://github.com/Arnold-RG/2daymovie/pull/34",
+     "created_at": "2026-11-20T21:19:37Z",
+     "draft": true
+    },
+    {
+     "number": 29,
+     "title": "Development/streaming rebuild",
+     "html_url": "https://github.com/Arnold-RG/2daymovie/pull/29",
+     "created_at": "2026-11-20T12:28:24Z",
+     "draft": false
+    },
+    {
+     "number": 24,
+     "title": "Security: protect local monitoring credentials and endpoints",
+     "html_url": "https://github.com/Arnold-RG/2daymovie/pull/24",
+     "created_at": "2026-11-20T07:16:49Z",
+     "draft": true
+    },
+    {
+     "number": 20,
+     "title": "Bump prometheus-client from 0.21.1 to 0.26.0",
+     "html_url": "https://github.com/Arnold-RG/2daymovie/pull/20",
+     "created_at": "2026-11-19T16:45:13Z",
+     "draft": false
+    },
+    {
+     "number": 19,
+     "title": "Bump gunicorn from 23.0.0 to 27.0.1",
+     "html_url": "https://github.com/Arnold-RG/2daymovie/pull/19",
+     "created_at": "2026-11-19T16:45:09Z",
+     "draft": false
+    },
+    {
+     "number": 18,
+     "title": "Bump pytest from 8.3.5 to 9.2.0",
+     "html_url": "https://github.com/Arnold-RG/2daymovie/pull/18",
+     "created_at": "2026-11-19T16:45:04Z",
+     "draft": false
+    }
+   ],
+   "ci": {
+    "name": "CI",
+    "status": "completed",
+    "conclusion": "success",
+    "html_url": "https://github.com/Arnold-RG/2daymovie/actions/runs/45861611605",
+    "created_at": "2026-11-26T16:45:02Z",
+    "branch": "dependabot/github_actions/actions/upload-pages-artifact-5.0.0"
+   },
+   "fetchedAt": "2026-12-02T21:50:22.948Z"
+  },
+  "our-money-hub": {
+   "pushed_at": "2026-11-25T22:08:04Z",
+   "open_issues_count": 0,
+   "issues": [],
+   "pulls": [],
+   "commits": [
+    {
+     "sha": "75d3b42",
+     "message": "Fit page headers and the search sheet on a phone",
+     "date": "2026-11-25T21:10:42Z",
+     "html_url": "https://github.com/Arnold-RG/our-money-hub/commit/75d3b42458f2be6bac21a33c75dda161e3430cd6"
+    },
+    {
+     "sha": "ec321ef",
+     "message": "Add a Settings way to regenerate MFA recovery codes",
+     "date": "2026-11-25T17:05:00Z",
+     "html_url": "https://github.com/Arnold-RG/our-money-hub/commit/ec321ef0bbbcb4d4cad5a4b3da0163df0a4621bf"
+    },
+    {
+     "sha": "48783bc",
+     "message": "Stand Our Money Hub alone, fit the phone layout, and add trusted-device unlock",
+     "date": "2026-11-25T14:48:36Z",
+     "html_url": "https://github.com/Arnold-RG/our-money-hub/commit/48783bc387d67ceaec90866e3f85c29d8a4905ed"
+    },
+    {
+     "sha": "68f05f4",
+     "message": "Attach budgets to RAGI projects and deliver signed ecosystem events",
+     "date": "2026-11-25T13:21:29Z",
+     "html_url": "https://github.com/Arnold-RG/our-money-hub/commit/68f05f4d19de8cf83666686c3bc9c221ed5cc5f4"
+    },
+    {
+     "sha": "75c062e",
+     "message": "Say when owner setup cannot reach the server",
+     "date": "2026-11-25T12:28:06Z",
+     "html_url": "https://github.com/Arnold-RG/our-money-hub/commit/75c062e3614a60ec348a8619394709b3200945fd"
+    }
+   ],
+   "ci": {
+    "name": "CI",
+    "status": "completed",
+    "conclusion": "failure",
+    "html_url": "https://github.com/Arnold-RG/our-money-hub/actions/runs/45710581697",
+    "created_at": "2026-11-25T22:08:07Z",
+    "branch": "main"
+   },
+   "fetchedAt": "2026-12-02T21:50:22.948Z"
+  },
+  "ragi": {
+   "pushed_at": "2026-11-25T15:31:45Z",
+   "open_issues_count": 0,
+   "issues": [],
+   "pulls": [],
+   "commits": [
+    {
+     "sha": "3f1b6a9",
+     "message": "Stand RAGI alone, fit the phone layout, and add trusted-device unlock",
+     "date": "2026-11-25T14:48:36Z",
+     "html_url": "https://github.com/Arnold-RG/ragi/commit/3f1b6a94507e779377932641d43839e1f5241112"
+    },
+    {
+     "sha": "32111bf",
+     "message": "Wire the project registry, GitHub sync and Our Money Hub into RAGI",
+     "date": "2026-11-25T13:21:24Z",
+     "html_url": "https://github.com/Arnold-RG/ragi/commit/32111bf5f918e85efeca83a2209b696724aa8279"
+    },
+    {
+     "sha": "4e10d63",
+     "message": "Say when owner setup cannot reach the server",
+     "date": "2026-11-25T12:28:06Z",
+     "html_url": "https://github.com/Arnold-RG/ragi/commit/4e10d63f2262210fd11deccbab80f7a1664cbb45"
+    },
+    {
+     "sha": "4bd7afa",
+     "message": "Lowercase usernames on the setup form so phones can submit",
+     "date": "2026-11-25T12:20:21Z",
+     "html_url": "https://github.com/Arnold-RG/ragi/commit/4bd7afaeba8e1a0362dc65a3debef9259d4cbe64"
+    },
+    {
+     "sha": "bc653be",
+     "message": "Show a disabled Create account form when sign-up is closed",
+     "date": "2026-11-25T11:57:34Z",
+     "html_url": "https://github.com/Arnold-RG/ragi/commit/bc653be15363b9455dadcdedd5c116827dc0c960"
+    }
+   ],
+   "ci": {
+    "name": "ci",
+    "status": "completed",
+    "conclusion": "failure",
+    "html_url": "https://github.com/Arnold-RG/ragi/actions/runs/45646179115",
+    "created_at": "2026-11-25T15:31:47Z",
+    "branch": "main"
+   },
+   "fetchedAt": "2026-12-02T21:50:22.948Z"
+  },
+  "arnova-group": {
+   "pushed_at": "2026-11-24T16:34:33Z",
+   "open_issues_count": 2,
+   "commits": [
+    {
+     "sha": "6cfc67a",
+     "message": "What's new: Arnova Group Agency site, clean start",
+     "date": "2026-11-24T16:33:30Z",
+     "html_url": "https://github.com/Arnold-RG/arnova-group/commit/6cfc67ad68f88e0a1b344b413e9036903ce5b9aa"
+    }
+   ],
+   "issues": [],
+   "pulls": [
+    {
+     "number": 2,
+     "title": "Bump actions/setup-node from 4 to 7",
+     "html_url": "https://github.com/Arnold-RG/arnova-group/pull/2",
+     "created_at": "2026-11-24T16:34:35Z",
+     "draft": false
+    },
+    {
+     "number": 1,
+     "title": "Bump actions/checkout from 4 to 7",
+     "html_url": "https://github.com/Arnold-RG/arnova-group/pull/1",
+     "created_at": "2026-11-24T16:34:32Z",
+     "draft": false
+    }
+   ],
+   "ci": {
+    "name": "github_actions in /. - Update #1738891797",
+    "status": "completed",
+    "conclusion": "success",
+    "html_url": "https://github.com/Arnold-RG/arnova-group/actions/runs/46371671382",
+    "created_at": "2026-11-30T07:10:11Z",
+    "branch": "main"
+   },
+   "fetchedAt": "2026-12-02T21:50:22.948Z"
+  },
+  "elvora": {
+   "pushed_at": "2026-11-21T12:02:36Z",
+   "open_issues_count": 9,
+   "commits": [
+    {
+     "sha": "d33610b",
+     "message": "Merge pull request #15 from Arnold-RG/rebuild/elvora-app",
+     "date": "2026-11-21T12:00:33Z",
+     "html_url": "https://github.com/Arnold-RG/elvora/commit/d33610b51b9227cf9076cff580bce5d968b83fc7"
+    },
+    {
+     "sha": "a907562",
+     "message": "Service workers: only delete our own caches on a shared origin; kill-switch reloads open tabs; pin Pages actions to SHAs",
+     "date": "2026-11-21T11:30:55Z",
+     "html_url": "https://github.com/Arnold-RG/elvora/commit/a907562aba69d33957e426ea1148436a18c7d54a"
+    },
+    {
+     "sha": "d7f539d",
+     "message": "Pages: publish the new web app from app/ at /elvora/app/; retire the old Flutter service worker",
+     "date": "2026-11-21T11:05:55Z",
+     "html_url": "https://github.com/Arnold-RG/elvora/commit/d7f539d39dc0859234a739f4b7661eff9e6d40b9"
+    },
+    {
+     "sha": "d02179a",
+     "message": "Show focus ring on main after Skip; make USDA citation link 24px tall",
+     "date": "2026-11-21T11:00:00Z",
+     "html_url": "https://github.com/Arnold-RG/elvora/commit/d02179ad7b891ff850ddaddc38bd9a45fa412afe"
+    },
+    {
+     "sha": "0e14964",
+     "message": "Test the skip link and inline link tap targets",
+     "date": "2026-11-21T02:42:22Z",
+     "html_url": "https://github.com/Arnold-RG/elvora/commit/0e14964975c70109154a9744265c20be149d8d7f"
+    }
+   ],
+   "issues": [],
+   "pulls": [
+    {
+     "number": 14,
+     "title": "Security: redact AI coach provider errors from debug logs",
+     "html_url": "https://github.com/Arnold-RG/elvora/pull/14",
+     "created_at": "2026-11-21T06:45:37Z",
+     "draft": true
+    },
+    {
+     "number": 13,
+     "title": "Bump google_fonts from 6.3.3 to 8.2.1",
+     "html_url": "https://github.com/Arnold-RG/elvora/pull/13",
+     "created_at": "2026-11-19T13:19:01Z",
+     "draft": false
+    },
+    {
+     "number": 12,
+     "title": "Bump permission_handler from 11.4.0 to 13.0.2",
+     "html_url": "https://github.com/Arnold-RG/elvora/pull/12",
+     "created_at": "2026-11-19T13:19:00Z",
+     "draft": false
+    },
+    {
+     "number": 11,
+     "title": "Bump speech_to_text from 7.4.0 to 7.5.0",
+     "html_url": "https://github.com/Arnold-RG/elvora/pull/11",
+     "created_at": "2026-11-19T13:18:55Z",
+     "draft": false
+    },
+    {
+     "number": 10,
+     "title": "Bump local_auth from 2.3.0 to 3.0.2",
+     "html_url": "https://github.com/Arnold-RG/elvora/pull/10",
+     "created_at": "2026-11-19T13:18:55Z",
+     "draft": false
+    },
+    {
+     "number": 9,
+     "title": "Bump cupertino_icons from 1.0.9 to 2.0.0",
+     "html_url": "https://github.com/Arnold-RG/elvora/pull/9",
+     "created_at": "2026-11-19T13:18:48Z",
+     "draft": false
+    },
+    {
+     "number": 8,
+     "title": "Bump actions/deploy-pages from 4.0.5 to 5.0.1",
+     "html_url": "https://github.com/Arnold-RG/elvora/pull/8",
+     "created_at": "2026-11-19T13:17:18Z",
+     "draft": false
+    },
+    {
+     "number": 7,
+     "title": "Bump actions/checkout from 4 to 7",
+     "html_url": "https://github.com/Arnold-RG/elvora/pull/7",
+     "created_at": "2026-11-19T13:17:15Z",
+     "draft": false
+    },
+    {
+     "number": 6,
+     "title": "Bump actions/upload-pages-artifact from 3.0.1 to 5.0.0",
+     "html_url": "https://github.com/Arnold-RG/elvora/pull/6",
+     "created_at": "2026-11-19T13:17:13Z",
+     "draft": false
+    }
+   ],
+   "ci": {
+    "name": "CI",
+    "status": "completed",
+    "conclusion": "success",
+    "html_url": "https://github.com/Arnold-RG/elvora/actions/runs/44901942207",
+    "created_at": "2026-11-21T12:02:40Z",
+    "branch": "dependabot/github_actions/actions/upload-pages-artifact-5"
+   },
+   "fetchedAt": "2026-12-02T21:50:22.948Z"
+  },
+  "kingdom-life-krakow": {
+   "pushed_at": "2026-11-20T01:00:05Z",
+   "open_issues_count": 4,
+   "commits": [
+    {
+     "sha": "6f3ff44",
+     "message": "Run static-site quality checks on pushes and pull requests",
+     "date": "2026-11-19T13:20:04Z",
+     "html_url": "https://github.com/Arnold-RG/kingdom-life-krakow/commit/6f3ff447af1ba0358090342043b80ae497a5331c"
+    },
+    {
+     "sha": "9fc5108",
+     "message": "Add actual static-site metadata and asset integrity tests",
+     "date": "2026-11-19T13:19:56Z",
+     "html_url": "https://github.com/Arnold-RG/kingdom-life-krakow/commit/9fc5108952f2d2cbb8bbd7bc8c261c34b0bb8736"
+    },
+    {
+     "sha": "78bb479",
+     "message": "Remove unimplemented roadmap prose from README",
+     "date": "2026-11-19T13:18:57Z",
+     "html_url": "https://github.com/Arnold-RG/kingdom-life-krakow/commit/78bb479512982349f55508501c8b01bd052ed5ab"
+    },
+    {
+     "sha": "f653980",
+     "message": "Enable reviewed automated dependency security updates",
+     "date": "2026-11-19T13:17:02Z",
+     "html_url": "https://github.com/Arnold-RG/kingdom-life-krakow/commit/f65398066ce8bb84fbf67d2c579c19b791ad8d66"
+    },
+    {
+     "sha": "6b85592",
+     "message": "Document project architecture, development, security, CI/CD and roadmap",
+     "date": "2026-11-19T13:06:13Z",
+     "html_url": "https://github.com/Arnold-RG/kingdom-life-krakow/commit/6b85592c209b3113f5982a4e527262bf8c5a2b91"
+    }
+   ],
+   "issues": [],
+   "pulls": [
+    {
+     "number": 14,
+     "title": "Security: apply risk-based controls and review policy",
+     "html_url": "https://github.com/Arnold-RG/kingdom-life-krakow/pull/14",
+     "created_at": "2026-11-20T01:00:18Z",
+     "draft": true
+    },
+    {
+     "number": 13,
+     "title": "chore(deps): bump actions/checkout from 4 to 7",
+     "html_url": "https://github.com/Arnold-RG/kingdom-life-krakow/pull/13",
+     "created_at": "2026-11-19T13:18:14Z",
+     "draft": false
+    },
+    {
+     "number": 12,
+     "title": "chore(deps): bump actions/upload-pages-artifact from 3 to 5",
+     "html_url": "https://github.com/Arnold-RG/kingdom-life-krakow/pull/12",
+     "created_at": "2026-11-19T13:18:11Z",
+     "draft": false
+    },
+    {
+     "number": 11,
+     "title": "chore(deps): bump actions/deploy-pages from 4 to 5",
+     "html_url": "https://github.com/Arnold-RG/kingdom-life-krakow/pull/11",
+     "created_at": "2026-11-19T13:18:07Z",
+     "draft": false
+    }
+   ],
+   "ci": {
+    "name": "Static website quality",
+    "status": "completed",
+    "conclusion": "success",
+    "html_url": "https://github.com/Arnold-RG/kingdom-life-krakow/actions/runs/44650302601",
+    "created_at": "2026-11-20T01:00:23Z",
+    "branch": "security/risk-based-controls-20261120"
+   },
+   "fetchedAt": "2026-12-02T21:50:22.948Z"
+  },
+  "log-analyzer": {
+   "pushed_at": "2026-11-20T00:59:39Z",
+   "open_issues_count": 2,
+   "commits": [
+    {
+     "sha": "0c59ec1",
+     "message": "Enforce least-privilege read-only token for CI verification",
+     "date": "2026-11-19T13:23:04Z",
+     "html_url": "https://github.com/Arnold-RG/log-analyzer/commit/0c59ec1f50d8458e18c304b2f948859090f99338"
+    },
+    {
+     "sha": "6803f8d",
+     "message": "Enable review-based automated dependency updates",
+     "date": "2026-11-19T13:17:50Z",
+     "html_url": "https://github.com/Arnold-RG/log-analyzer/commit/6803f8d7b07fec97a33649706c4216b9b4cbf54b"
+    },
+    {
+     "sha": "4d4301c",
+     "message": "Enrich security utility README with safe operation and CI release criteria",
+     "date": "2026-11-19T13:08:37Z",
+     "html_url": "https://github.com/Arnold-RG/log-analyzer/commit/4d4301cf156504b8412d21c677863a725e842c76"
+    },
+    {
+     "sha": "21ffeb5",
+     "message": "Initial release: log-analyzer (PowerShell + bash), README, tests, CI",
+     "date": "2026-11-14T12:59:42Z",
+     "html_url": "https://github.com/Arnold-RG/log-analyzer/commit/21ffeb58ec85dace853cf1271abad19a089f5bdf"
+    }
+   ],
+   "issues": [],
+   "pulls": [
+    {
+     "number": 2,
+     "title": "Security: apply risk-based controls and review policy",
+     "html_url": "https://github.com/Arnold-RG/log-analyzer/pull/2",
+     "created_at": "2026-11-20T01:00:31Z",
+     "draft": true
+    },
+    {
+     "number": 1,
+     "title": "Bump actions/checkout from 4 to 7",
+     "html_url": "https://github.com/Arnold-RG/log-analyzer/pull/1",
+     "created_at": "2026-11-19T13:18:59Z",
+     "draft": false
+    }
+   ],
+   "ci": {
+    "name": "github_actions in /. - Update #1741254330",
+    "status": "completed",
+    "conclusion": "success",
+    "html_url": "https://github.com/Arnold-RG/log-analyzer/actions/runs/46503197356",
+    "created_at": "2026-11-30T20:10:21Z",
+    "branch": "main"
+   },
+   "fetchedAt": "2026-12-02T21:50:22.948Z"
+  },
+  "security-hardening-checker": {
+   "pushed_at": "2026-11-20T00:59:37Z",
+   "open_issues_count": 2,
+   "commits": [
+    {
+     "sha": "c457f76",
+     "message": "Enforce least-privilege read-only token for CI verification",
+     "date": "2026-11-19T13:23:00Z",
+     "html_url": "https://github.com/Arnold-RG/security-hardening-checker/commit/c457f763d32d336c21a93d50bfde8cd974e3c5cd"
+    },
+    {
+     "sha": "8489797",
+     "message": "Enable review-based automated dependency updates",
+     "date": "2026-11-19T13:17:46Z",
+     "html_url": "https://github.com/Arnold-RG/security-hardening-checker/commit/8489797939de6058bdd0af623f962f38c7b2d0c2"
+    },
+    {
+     "sha": "e904520",
+     "message": "Enrich security utility README with safe operation and CI release criteria",
+     "date": "2026-11-19T13:08:34Z",
+     "html_url": "https://github.com/Arnold-RG/security-hardening-checker/commit/e9045202f33b26ed6b11e2bcce857cfa09c548b4"
+    },
+    {
+     "sha": "5aa3457",
+     "message": "Initial release: security-hardening-checker (PowerShell + bash), README, tests, CI",
+     "date": "2026-11-14T12:59:42Z",
+     "html_url": "https://github.com/Arnold-RG/security-hardening-checker/commit/5aa3457f7b30a36daea50d297228a42154ab943b"
+    }
+   ],
+   "issues": [],
+   "pulls": [
+    {
+     "number": 2,
+     "title": "Security: apply risk-based controls and review policy",
+     "html_url": "https://github.com/Arnold-RG/security-hardening-checker/pull/2",
+     "created_at": "2026-11-20T01:00:29Z",
+     "draft": true
+    },
+    {
+     "number": 1,
+     "title": "Bump actions/checkout from 4 to 7",
+     "html_url": "https://github.com/Arnold-RG/security-hardening-checker/pull/1",
+     "created_at": "2026-11-19T13:18:49Z",
+     "draft": false
+    }
+   ],
+   "ci": {
+    "name": "github_actions in /. - Update #1737784442",
+    "status": "completed",
+    "conclusion": "success",
+    "html_url": "https://github.com/Arnold-RG/security-hardening-checker/actions/runs/46334170891",
+    "created_at": "2026-11-30T01:19:15Z",
+    "branch": "main"
+   },
+   "fetchedAt": "2026-12-02T21:50:22.948Z"
+  },
+  "network-monitor": {
+   "pushed_at": "2026-11-20T00:59:35Z",
+   "open_issues_count": 2,
+   "commits": [
+    {
+     "sha": "db6db6f",
+     "message": "Enforce least-privilege read-only token for CI verification",
+     "date": "2026-11-19T13:22:54Z",
+     "html_url": "https://github.com/Arnold-RG/network-monitor/commit/db6db6f808bf3295aef8714b87f4110eb10a1d29"
+    },
+    {
+     "sha": "c1f91d8",
+     "message": "Enable review-based automated dependency updates",
+     "date": "2026-11-19T13:17:41Z",
+     "html_url": "https://github.com/Arnold-RG/network-monitor/commit/c1f91d8686dba89213f1e5220638dd773860b1d4"
+    },
+    {
+     "sha": "36b9d99",
+     "message": "Enrich security utility README with safe operation and CI release criteria",
+     "date": "2026-11-19T13:08:32Z",
+     "html_url": "https://github.com/Arnold-RG/network-monitor/commit/36b9d991e4f33e4a36b8e4ac59ef03af3c8c3256"
+    },
+    {
+     "sha": "770fefa",
+     "message": "Initial release: network-monitor (PowerShell + bash), README, tests, CI",
+     "date": "2026-11-14T12:59:42Z",
+     "html_url": "https://github.com/Arnold-RG/network-monitor/commit/770fefa87c8b6c2dde713377c39d8c0f0fcb3985"
+    }
+   ],
+   "issues": [],
+   "pulls": [
+    {
+     "number": 2,
+     "title": "Security: apply risk-based controls and review policy",
+     "html_url": "https://github.com/Arnold-RG/network-monitor/pull/2",
+     "created_at": "2026-11-20T01:00:27Z",
+     "draft": true
+    },
+    {
+     "number": 1,
+     "title": "Bump actions/checkout from 4 to 7",
+     "html_url": "https://github.com/Arnold-RG/network-monitor/pull/1",
+     "created_at": "2026-11-19T13:20:26Z",
+     "draft": false
+    }
+   ],
+   "ci": {
+    "name": "github_actions in /. - Update #1739481263",
+    "status": "completed",
+    "conclusion": "success",
+    "html_url": "https://github.com/Arnold-RG/network-monitor/actions/runs/46395042393",
+    "created_at": "2026-11-30T09:55:03Z",
+    "branch": "main"
+   },
+   "fetchedAt": "2026-12-02T21:50:22.948Z"
+  },
+  "port-scanner": {
+   "pushed_at": "2026-11-20T00:59:33Z",
+   "open_issues_count": 2,
+   "commits": [
+    {
+     "sha": "b2dd5b6",
+     "message": "Enforce least-privilege read-only token for CI verification",
+     "date": "2026-11-19T13:22:52Z",
+     "html_url": "https://github.com/Arnold-RG/port-scanner/commit/b2dd5b65ebbfc84746d11055310f11701eeba7f6"
+    },
+    {
+     "sha": "1ceea8e",
+     "message": "Enable review-based automated dependency updates",
+     "date": "2026-11-19T13:17:38Z",
+     "html_url": "https://github.com/Arnold-RG/port-scanner/commit/1ceea8e36f40839bf35e72ecc145757e5072062c"
+    },
+    {
+     "sha": "02fbb82",
+     "message": "Expand existing README with repository governance and release standards",
+     "date": "2026-11-19T13:08:12Z",
+     "html_url": "https://github.com/Arnold-RG/port-scanner/commit/02fbb823cb5a4a63848e8658aa4f57e17d78003a"
+    },
+    {
+     "sha": "01cb0b2",
+     "message": "Initial release: port-scanner (PowerShell + bash), README, tests, CI",
+     "date": "2026-11-14T12:59:42Z",
+     "html_url": "https://github.com/Arnold-RG/port-scanner/commit/01cb0b2e741e6e8150f86cabbb7088b6e45a9241"
+    }
+   ],
+   "issues": [],
+   "pulls": [
+    {
+     "number": 2,
+     "title": "Security: apply risk-based controls and review policy",
+     "html_url": "https://github.com/Arnold-RG/port-scanner/pull/2",
+     "created_at": "2026-11-20T01:00:25Z",
+     "draft": true
+    },
+    {
+     "number": 1,
+     "title": "Bump actions/checkout from 4 to 7",
+     "html_url": "https://github.com/Arnold-RG/port-scanner/pull/1",
+     "created_at": "2026-11-19T13:18:13Z",
+     "draft": false
+    }
+   ],
+   "ci": {
+    "name": "github_actions in /. - Update #1741779089",
+    "status": "completed",
+    "conclusion": "success",
+    "html_url": "https://github.com/Arnold-RG/port-scanner/actions/runs/46539542967",
+    "created_at": "2026-11-30T23:46:19Z",
+    "branch": "main"
+   },
+   "fetchedAt": "2026-12-02T21:50:22.948Z"
+  },
+  "network-scanner": {
+   "pushed_at": "2026-11-20T00:59:32Z",
+   "open_issues_count": 3,
+   "commits": [
+    {
+     "sha": "aca9225",
+     "message": "Enforce least-privilege read-only token for CI verification",
+     "date": "2026-11-19T13:22:48Z",
+     "html_url": "https://github.com/Arnold-RG/network-scanner/commit/aca922581994fe2785474ad2029e08f4f3e6fca4"
+    },
+    {
+     "sha": "8fafd48",
+     "message": "Enable review-based automated dependency updates",
+     "date": "2026-11-19T13:17:33Z",
+     "html_url": "https://github.com/Arnold-RG/network-scanner/commit/8fafd48eb0337449bcd5c92bd7532146ad51cda8"
+    },
+    {
+     "sha": "b3a65f0",
+     "message": "Expand existing README with repository governance and release standards",
+     "date": "2026-11-19T13:08:09Z",
+     "html_url": "https://github.com/Arnold-RG/network-scanner/commit/b3a65f012847c370a8b526f25c5cbe1419a0184d"
+    },
+    {
+     "sha": "77fd2b6",
+     "message": "tests: accept other open ports (e.g. SSH on CI runners) in the CSV check",
+     "date": "2026-11-14T13:02:21Z",
+     "html_url": "https://github.com/Arnold-RG/network-scanner/commit/77fd2b6876ed9993e0431558131deb8be6c7ff28"
+    },
+    {
+     "sha": "c87a0df",
+     "message": "Initial release: network-scanner (PowerShell + bash), README, tests, CI",
+     "date": "2026-11-14T12:59:42Z",
+     "html_url": "https://github.com/Arnold-RG/network-scanner/commit/c87a0df88a4e855e51f0c0ece0542872f3aa13a2"
+    }
+   ],
+   "issues": [],
+   "pulls": [
+    {
+     "number": 3,
+     "title": "Security: apply risk-based controls and review policy",
+     "html_url": "https://github.com/Arnold-RG/network-scanner/pull/3",
+     "created_at": "2026-11-20T01:00:23Z",
+     "draft": true
+    },
+    {
+     "number": 2,
+     "title": "Bump actions/checkout from 4 to 7",
+     "html_url": "https://github.com/Arnold-RG/network-scanner/pull/2",
+     "created_at": "2026-11-19T13:19:34Z",
+     "draft": false
+    },
+    {
+     "number": 1,
+     "title": "network-scanner v2: discovery, vendors, ARP-spoof and DNS analyzers",
+     "html_url": "https://github.com/Arnold-RG/network-scanner/pull/1",
+     "created_at": "2026-11-14T13:52:33Z",
+     "draft": false
+    }
+   ],
+   "ci": {
+    "name": "github_actions in /. - Update #1739660579",
+    "status": "completed",
+    "conclusion": "success",
+    "html_url": "https://github.com/Arnold-RG/network-scanner/actions/runs/46404673618",
+    "created_at": "2026-11-30T10:56:42Z",
+    "branch": "main"
+   },
+   "fetchedAt": "2026-12-02T21:50:22.948Z"
+  },
+  "Boutique-la-difference": {
+   "pushed_at": "2026-11-19T14:04:59Z",
+   "open_issues_count": 3,
+   "commits": [
+    {
+     "sha": "ad5e937",
+     "message": "Rebuild Boutique La Différence public storefront",
+     "date": "2026-11-19T14:04:59Z",
+     "html_url": "https://github.com/Arnold-RG/Boutique-la-difference/commit/ad5e9376543e096c3a4c8286fed09967ca32caca"
+    },
+    {
+     "sha": "a17a3ff",
+     "message": "Remove planning-only roadmap from public README; track actual implementation in code and CI",
+     "date": "2026-11-19T13:18:19Z",
+     "html_url": "https://github.com/Arnold-RG/Boutique-la-difference/commit/a17a3ffc04e646518c6b36ef7791559fa22b6660"
+    },
+    {
+     "sha": "d949f7b",
+     "message": "Enable reviewed weekly dependency and GitHub Actions updates",
+     "date": "2026-11-19T13:16:32Z",
+     "html_url": "https://github.com/Arnold-RG/Boutique-la-difference/commit/d949f7b99f490e7f7197e25ec2383d36ad52c677"
+    },
+    {
+     "sha": "f42c907",
+     "message": "Add detailed README for architecture, safe setup, quality and operations",
+     "date": "2026-11-19T13:07:06Z",
+     "html_url": "https://github.com/Arnold-RG/Boutique-la-difference/commit/f42c9074e100e98e63541b635554c7d7f4d1d2cc"
+    },
+    {
+     "sha": "f9799d6",
+     "message": "Add cross-OS compatibility smoke checks for Boutique La Différence",
+     "date": "2026-11-19T11:39:45Z",
+     "html_url": "https://github.com/Arnold-RG/Boutique-la-difference/commit/f9799d67da34e84939e4e83cef7be729d756894c"
+    }
+   ],
+   "issues": [],
+   "pulls": [
+    {
+     "number": 6,
+     "title": "Bump actions/checkout from 4 to 7",
+     "html_url": "https://github.com/Arnold-RG/Boutique-la-difference/pull/6",
+     "created_at": "2026-11-19T13:17:20Z",
+     "draft": false
+    },
+    {
+     "number": 5,
+     "title": "Bump actions/configure-pages from 5 to 6",
+     "html_url": "https://github.com/Arnold-RG/Boutique-la-difference/pull/5",
+     "created_at": "2026-11-19T13:17:17Z",
+     "draft": false
+    },
+    {
+     "number": 4,
+     "title": "Bump actions/deploy-pages from 4 to 5",
+     "html_url": "https://github.com/Arnold-RG/Boutique-la-difference/pull/4",
+     "created_at": "2026-11-19T13:17:15Z",
+     "draft": false
+    }
+   ],
+   "ci": {
+    "name": "Cross-platform boutique static checks",
+    "status": "completed",
+    "conclusion": "failure",
+    "html_url": "https://github.com/Arnold-RG/Boutique-la-difference/actions/runs/44539928310",
+    "created_at": "2026-11-19T14:05:02Z",
+    "branch": "main"
+   },
+   "fetchedAt": "2026-12-02T21:57:26.960Z"
+  },
+  "AbroadCost": {
+   "pushed_at": "2026-11-19T13:20:07Z",
+   "open_issues_count": 3,
+   "commits": [
+    {
+     "sha": "fb34ec7",
+     "message": "Run static-site quality checks on pushes and pull requests",
+     "date": "2026-11-19T13:20:07Z",
+     "html_url": "https://github.com/Arnold-RG/AbroadCost/commit/fb34ec7d302d79eb0ab1b97b0028a755eb76f178"
+    },
+    {
+     "sha": "08dd4f2",
+     "message": "Add actual static-site metadata and asset integrity tests",
+     "date": "2026-11-19T13:19:58Z",
+     "html_url": "https://github.com/Arnold-RG/AbroadCost/commit/08dd4f280d466fbb01058872ec02798927d4dda7"
+    },
+    {
+     "sha": "5657646",
+     "message": "Remove unimplemented roadmap prose from README",
+     "date": "2026-11-19T13:19:01Z",
+     "html_url": "https://github.com/Arnold-RG/AbroadCost/commit/5657646e338f63d5d3d317c064b25a0195384c5d"
+    },
+    {
+     "sha": "5cd0abe",
+     "message": "Enable reviewed automated dependency security updates",
+     "date": "2026-11-19T13:17:04Z",
+     "html_url": "https://github.com/Arnold-RG/AbroadCost/commit/5cd0abe6c57c7f3118f7dea24e259fcd7ec9dbfa"
+    },
+    {
+     "sha": "52aabf1",
+     "message": "Document project architecture, development, security, CI/CD and roadmap",
+     "date": "2026-11-19T13:06:15Z",
+     "html_url": "https://github.com/Arnold-RG/AbroadCost/commit/52aabf1a75b6e0fb00a4457d8b4c290bc0e7128f"
+    }
+   ],
+   "issues": [],
+   "pulls": [
+    {
+     "number": 8,
+     "title": "chore(deps): bump actions/upload-pages-artifact from 3 to 5",
+     "html_url": "https://github.com/Arnold-RG/AbroadCost/pull/8",
+     "created_at": "2026-11-19T13:18:09Z",
+     "draft": false
+    },
+    {
+     "number": 7,
+     "title": "chore(deps): bump actions/checkout from 4 to 7",
+     "html_url": "https://github.com/Arnold-RG/AbroadCost/pull/7",
+     "created_at": "2026-11-19T13:18:07Z",
+     "draft": false
+    },
+    {
+     "number": 6,
+     "title": "chore(deps): bump actions/deploy-pages from 4 to 5",
+     "html_url": "https://github.com/Arnold-RG/AbroadCost/pull/6",
+     "created_at": "2026-11-19T13:18:03Z",
+     "draft": false
+    }
+   ],
+   "ci": {
+    "name": "Static website quality",
+    "status": "completed",
+    "conclusion": "success",
+    "html_url": "https://github.com/Arnold-RG/AbroadCost/actions/runs/44532429452",
+    "created_at": "2026-11-19T13:20:10Z",
+    "branch": "main"
+   },
+   "fetchedAt": "2026-12-02T21:57:26.960Z"
+  },
+  "study-atlas": {
+   "pushed_at": "2026-11-19T13:18:25Z",
+   "open_issues_count": 7,
+   "commits": [
+    {
+     "sha": "265c467",
+     "message": "Remove planning-only roadmap from public README; track actual implementation in code and CI",
+     "date": "2026-11-19T13:18:25Z",
+     "html_url": "https://github.com/Arnold-RG/study-atlas/commit/265c4673814ad1509d04f6b78adcaf4f962ed5a0"
+    },
+    {
+     "sha": "40e3d81",
+     "message": "Enable reviewed weekly dependency and GitHub Actions updates",
+     "date": "2026-11-19T13:16:40Z",
+     "html_url": "https://github.com/Arnold-RG/study-atlas/commit/40e3d81e52bf920ab5e3391069cc5eb25993919c"
+    },
+    {
+     "sha": "5d4ff0c",
+     "message": "Add professional project README, setup instructions, security and DevOps roadmap",
+     "date": "2026-11-19T13:05:26Z",
+     "html_url": "https://github.com/Arnold-RG/study-atlas/commit/5d4ff0c064e407f513f2df52148c5bf4b77f958d"
+    },
+    {
+     "sha": "f09dbba",
+     "message": "Add cross-platform web smoke checks for Study Atlas",
+     "date": "2026-11-19T11:40:26Z",
+     "html_url": "https://github.com/Arnold-RG/study-atlas/commit/f09dbba0ab39da497ad3c56afcce23663cef061b"
+    },
+    {
+     "sha": "b7a24da",
+     "message": "chore: establish fresh project snapshot",
+     "date": "2026-11-19T01:12:08Z",
+     "html_url": "https://github.com/Arnold-RG/study-atlas/commit/b7a24daa0e99fe6f50e63277a01f27ddecbf5e1e"
+    }
+   ],
+   "issues": [],
+   "pulls": [
+    {
+     "number": 10,
+     "title": "Update pandas requirement from >=2.2 to >=2.3.3",
+     "html_url": "https://github.com/Arnold-RG/study-atlas/pull/10",
+     "created_at": "2026-11-19T13:17:48Z",
+     "draft": false
+    },
+    {
+     "number": 9,
+     "title": "Update matplotlib requirement from >=3.8 to >=3.10.9",
+     "html_url": "https://github.com/Arnold-RG/study-atlas/pull/9",
+     "created_at": "2026-11-19T13:17:48Z",
+     "draft": false
+    },
+    {
+     "number": 8,
+     "title": "Update pytest requirement from >=8.0 to >=9.2.0",
+     "html_url": "https://github.com/Arnold-RG/study-atlas/pull/8",
+     "created_at": "2026-11-19T13:17:45Z",
+     "draft": false
+    },
+    {
+     "number": 7,
+     "title": "Update seaborn requirement from >=0.13 to >=0.13.2",
+     "html_url": "https://github.com/Arnold-RG/study-atlas/pull/7",
+     "created_at": "2026-11-19T13:17:38Z",
+     "draft": false
+    },
+    {
+     "number": 6,
+     "title": "Bump actions/setup-node from 4 to 7",
+     "html_url": "https://github.com/Arnold-RG/study-atlas/pull/6",
+     "created_at": "2026-11-19T13:17:31Z",
+     "draft": false
+    },
+    {
+     "number": 5,
+     "title": "Bump actions/checkout from 4 to 7",
+     "html_url": "https://github.com/Arnold-RG/study-atlas/pull/5",
+     "created_at": "2026-11-19T13:17:27Z",
+     "draft": false
+    },
+    {
+     "number": 4,
+     "title": "Bump actions/deploy-pages from 4 to 5",
+     "html_url": "https://github.com/Arnold-RG/study-atlas/pull/4",
+     "created_at": "2026-11-19T13:17:23Z",
+     "draft": false
+    }
+   ],
+   "ci": {
+    "name": "Publish site",
+    "status": "completed",
+    "conclusion": "success",
+    "html_url": "https://github.com/Arnold-RG/study-atlas/actions/runs/44532154170",
+    "created_at": "2026-11-19T13:18:27Z",
+    "branch": "main"
+   },
+   "fetchedAt": "2026-12-02T21:57:26.960Z"
+  }
+ },
+ "listFetchedAt": "2026-12-02T21:57:26.960Z",
+ "limited": null,
+ "snapshot": true
+}

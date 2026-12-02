@@ -1,0 +1,15 @@
+{
+  "name": "our-money-hub",
+  "version": "3.0.0",
+  "private": true,
+  "description": "Our Money Hub: a static money dashboard with sample data, live exchange rates and public GitHub projects. Created by Arnold Rurangwa / Arnova Group.",
+  "author": "Arnold Rurangwa / Arnova Group",
+  "type": "module",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "test": "node --test tests/*.test.mjs",
+    "snapshot": "node scripts/snapshot-fx.mjs && node scripts/snapshot-projects.mjs",
+    "serve": "python3 -m http.server 4321 --directory site"
+  }
+}

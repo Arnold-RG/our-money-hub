@@ -1,68 +1,31 @@
-# Our Money Hub on Render — created by Arnold Rurangwa / Arnova Group.
-# Two Free web services in Frankfurt. The database is a separate Neon
-# Postgres project (not Render Postgres). Set DATABASE_URL in the
-# Dashboard / MCP from the Neon connection string; do not commit it.
-# Region: Frankfurt. Do not commit secrets.
-
+# Our Money Hub on Render: one Static Site. Created by Arnold Rurangwa / Arnova Group.
+# No server, no database and no secrets: the build needs no environment variables at all.
+# Exchange rates and public GitHub data are fetched by the visitor's browser,
+# with snapshots in site/data/ as the offline fallback.
 services:
   - type: web
-    name: arnova-omh-api
-    runtime: docker
-    plan: free
-    region: frankfurt
-    branch: main
-    dockerfilePath: ./backend/Dockerfile
-    dockerContext: ./backend
-    healthCheckPath: /api/health
-    envVars:
-      - key: APP_ENV
-        value: production
-      - key: API_DOCS_ENABLED
-        value: "false"
-      - key: REGISTRATION_MODE
-        value: closed
-      - key: DEMO_LOGIN_ENABLED
-        value: "false"
-      - key: COOKIE_SECURE
-        value: "true"
-      - key: RATES_AUTO_SYNC
-        value: "true"
-      - key: FORWARDED_ALLOW_IPS
-        value: "*"
-      - key: DATABASE_URL
-        sync: false
-      - key: MIGRATE_DATABASE_URL
-        sync: false
-      - key: OMH_SECRET_KEY
-        generateValue: true
-      - key: OMH_FIELD_KEY
-        generateValue: true
-      - key: OMH_OWNER_SETUP_TOKEN
-        sync: false
-      - key: GITHUB_CLIENT_ID
-        sync: false
-      - key: GITHUB_CLIENT_SECRET
-        sync: false
-      - key: RESEND_API_KEY
-        sync: false
-      - key: MAIL_FROM
-        sync: false
-      - key: PUBLIC_BASE_URL
-        value: https://arnova-omh.onrender.com
-      - key: CORS_ORIGINS
-        value: https://arnova-omh.onrender.com
-
-  - type: web
+    runtime: static
     name: arnova-omh
-    runtime: docker
-    plan: free
-    region: frankfurt
     branch: main
-    dockerfilePath: ./frontend/Dockerfile
-    dockerContext: ./frontend
-    healthCheckPath: /login
-    envVars:
-      - key: NODE_ENV
-        value: production
-      - key: OMH_API_INTERNAL_URL
-        value: https://arnova-omh-api.onrender.com
+    buildCommand: npm run build
+    staticPublishPath: ./dist
+    pullRequestPreviewsEnabled: false
+    headers:
+      - path: /*
+        name: Content-Security-Policy
+        value: "default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self' https://api.github.com https://open.er-api.com https://api.frankfurter.dev; font-src 'self'; object-src 'none'; base-uri 'none'; form-action 'self'; frame-ancestors 'none'"
+      - path: /*
+        name: X-Frame-Options
+        value: DENY
+      - path: /*
+        name: X-Content-Type-Options
+        value: nosniff
+      - path: /*
+        name: Referrer-Policy
+        value: strict-origin-when-cross-origin
+      - path: /*
+        name: Permissions-Policy
+        value: "camera=(), microphone=(), geolocation=(), payment=()"
+      - path: /data/*
+        name: Cache-Control
+        value: "public, max-age=300"
