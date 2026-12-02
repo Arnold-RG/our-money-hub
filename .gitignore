@@ -12,28 +12,24 @@ pwfile
 pg.pass
 pgdata/
 *.sqlite3
-backend/omh-dev.sqlite3
-# python
-.venv/
-__pycache__/
-*.pyc
-.pytest_cache/
-.ruff_cache/
-.coverage
 # node
 node_modules/
-.next/
-out/
-frontend/test-results/
-frontend/playwright-report/
-*.tsbuildinfo
-next-env.d.ts
+dist/
+test-results/
+playwright-report/
 # logs
 *.log
-.runtime/
-frontend/playwright-output/
 .runtime/
 
 # Apple Sign In / APNs keys and Google OAuth client-secret files
 *.p8
 client_secret*.json
+
+# database backups and exports must never be committed
+backups/
+exports/
+*.dump
+*.sql
+*.sql.gz
+*.bak
+*.db
