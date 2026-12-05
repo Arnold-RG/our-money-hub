@@ -5,7 +5,7 @@ import {
   CircleAlert, TriangleAlert, CircleCheck, Info, type LucideIcon,
 } from "lucide-react";
 import { categoryColor } from "../lib/categories";
-import { fmt } from "../lib/money";
+import { fmt, fmtBare } from "../lib/money";
 import { monthLabel, addMonths } from "../lib/dates";
 import type { Currency } from "../lib/types";
 import type { Level } from "../lib/insights";
@@ -64,10 +64,11 @@ export function useTween(value: number, ms = 700): number {
   return v;
 }
 
-export function Money({ value, cur, sign, smart = true, className = "", animate = false }: { value: number; cur: Currency; sign?: boolean; smart?: boolean; className?: string; animate?: boolean }) {
+export function Money({ value, cur, sign, smart = true, className = "", animate = false, bare = false }: { value: number; cur: Currency; sign?: boolean; smart?: boolean; className?: string; animate?: boolean; bare?: boolean }) {
   const t = useTween(value);
-  const shown = animate ? t : value;
-  return <span className={`num ${className}`}>{fmt(animate ? Math.round(shown * 100) / 100 : shown, cur, { smart: animate ? Math.abs(value - Math.round(value)) < 0.005 : smart, sign })}</span>;
+  const shown = animate ? Math.round(t * 100) / 100 : value;
+  const whole = animate ? Math.abs(value - Math.round(value)) < 0.005 : smart;
+  return <span className={`num ${className}`}>{bare ? fmtBare(shown, cur, { smart: whole }) : fmt(shown, cur, { smart: whole, sign })}</span>;
 }
 
 export function Progress({ ratio, level = "good", label }: { ratio: number; level?: Level; label: string }) {

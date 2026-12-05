@@ -60,3 +60,19 @@ export function parseAmount(v: string): number | null {
   if (!Number.isFinite(n) || n <= 0 || n > 1e12) return null;
   return Math.round(n * 100) / 100;
 }
+
+/** Number only, no currency symbol (for tight spaces where the currency is shown elsewhere). */
+const bareCache = new Map<string, Intl.NumberFormat>();
+export function fmtBare(amount: number, cur: Currency, opts: { smart?: boolean } = {}): string {
+  if (!Number.isFinite(amount)) return "—";
+  const compact = Math.abs(amount) >= 100000;
+  const whole = !!opts.smart && Math.abs(amount - Math.round(amount)) < 0.005;
+  const d = whole ? 0 : decimals(cur);
+  const k = `${cur}|${compact}|${d}`;
+  let f = bareCache.get(k);
+  if (!f) {
+    f = new Intl.NumberFormat("en-GB", compact ? { notation: "compact", maximumFractionDigits: 1 } : { minimumFractionDigits: d, maximumFractionDigits: d });
+    bareCache.set(k, f);
+  }
+  return (amount < 0 ? "−" : "") + f.format(Math.abs(amount));
+}
