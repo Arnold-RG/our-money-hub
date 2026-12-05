@@ -1,11 +1,10 @@
 # Our Money Hub on Render: one Static Site. Created by Arnold Rurangwa / Arnova Group.
-# No server, no database and no secrets: the build needs no environment variables at all.
-# Exchange rates and public GitHub data are fetched by the visitor's browser,
-# with snapshots in site/data/ as the offline fallback.
+# No server, no database and no secrets. Everyone's money data stays in their own browser.
+# `npm run build` installs dependencies itself if they are missing, so the build command stays the same.
 services:
   - type: web
     runtime: static
-    name: arnova-omh
+    name: arnova-omh-live
     branch: main
     buildCommand: npm run build
     staticPublishPath: ./dist
@@ -13,7 +12,7 @@ services:
     headers:
       - path: /*
         name: Content-Security-Policy
-        value: "default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self' https://api.github.com https://open.er-api.com https://api.frankfurter.dev; font-src 'self'; object-src 'none'; base-uri 'none'; form-action 'self'; frame-ancestors 'none'"
+        value: "default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self' https://open.er-api.com https://api.frankfurter.dev; font-src 'self'; manifest-src 'self'; object-src 'none'; base-uri 'none'; form-action 'self'; frame-ancestors 'none'"
       - path: /*
         name: X-Frame-Options
         value: DENY
@@ -26,6 +25,9 @@ services:
       - path: /*
         name: Permissions-Policy
         value: "camera=(), microphone=(), geolocation=(), payment=()"
+      - path: /assets/*
+        name: Cache-Control
+        value: "public, max-age=31536000, immutable"
       - path: /data/*
         name: Cache-Control
         value: "public, max-age=300"
