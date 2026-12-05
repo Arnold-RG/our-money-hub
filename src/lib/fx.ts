@@ -32,6 +32,18 @@ export function complete(r: { rates?: Rates } | null | undefined): boolean {
   return !!r && WANT.every((c) => (r.rates?.[c] ?? 0) > 0);
 }
 
+/** Synchronous read of the last saved rates so totals can convert before a network fetch finishes. */
+export function readCachedFx(storage?: KV | null): FxResult | null {
+  if (!storage) return null;
+  try {
+    const cached = JSON.parse(storage.getItem(FX_CACHE_KEY) || "null") as FxResult | null;
+    if (cached && complete(cached)) return { ...cached, status: cached.status === "live" ? "cached" : cached.status };
+  } catch {
+    /* ignore */
+  }
+  return null;
+}
+
 async function getJson(f: Fetch, url: string): Promise<any> {
   const ctrl = new AbortController();
   const t = setTimeout(() => ctrl.abort(), 8000);

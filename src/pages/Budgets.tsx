@@ -2,7 +2,7 @@ import { Plus, Wallet } from "lucide-react";
 import { useApp } from "../state";
 import { budgetProgress, byCategory, inMonth, totals } from "../lib/calc";
 import { budgetLevel, pct } from "../lib/insights";
-import { convert, fmt } from "../lib/money";
+import { convert, fmt, fmtIn } from "../lib/money";
 import { monthLabel } from "../lib/dates";
 import { CatIcon, Empty, Progress } from "../components/ui";
 
@@ -41,10 +41,10 @@ export function Budgets() {
                     <CatIcon category={p.budget.category} />
                     <span style={{ minWidth: 0, display: "grid", gap: 7 }}>
                       <span className="budget-row" style={{ gap: 7 }}>
-                        <span className="top"><b>{p.budget.category}</b><span className="num">{fmt(p.used, p.budget.currency, { smart: true })} / {fmt(p.budget.limit, p.budget.currency, { smart: true })}</span></span>
+                        <span className="top"><b>{p.budget.category}</b><span className="num">{fmtIn(p.used, p.budget.currency, cur, rates, { smart: true })} / {fmtIn(p.budget.limit, p.budget.currency, cur, rates, { smart: true })}</span></span>
                         <Progress ratio={p.ratio} level={lvl} label={`${p.budget.category} budget used`} />
                         <span className="top" style={{ fontSize: 12 }}>
-                          <span className={lvl === "alert" ? "neg" : lvl === "warn" ? "" : "dim"} style={lvl === "warn" ? { color: "var(--warn)" } : undefined}>{p.ratio >= 1 ? `Over by ${fmt(p.used - p.budget.limit, p.budget.currency, { smart: true })}` : `${Math.round(p.ratio * 100)}% used · ${fmt(p.budget.limit - p.used, p.budget.currency, { smart: true })} left`}</span>
+                          <span className={lvl === "alert" ? "neg" : lvl === "warn" ? "" : "dim"} style={lvl === "warn" ? { color: "var(--warn)" } : undefined}>{p.ratio >= 1 ? `Over by ${fmtIn(p.used - p.budget.limit, p.budget.currency, cur, rates, { smart: true })}` : `${Math.round(p.ratio * 100)}% used · ${fmtIn(p.budget.limit - p.used, p.budget.currency, cur, rates, { smart: true })} left`}</span>
                           <span className="dim">{share != null ? `${pct(share)} of income` : ""}</span>
                         </span>
                       </span>

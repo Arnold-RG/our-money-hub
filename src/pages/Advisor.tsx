@@ -2,7 +2,7 @@ import { useEffect, useMemo, useState } from "react";
 import { Sparkles, Lightbulb, RotateCcw, Check, Lock } from "lucide-react";
 import { useApp } from "../state";
 import { allocation, analyse, health, projection, recommendations, savedSoFar, bucketOf } from "../lib/advisor";
-import { fmt } from "../lib/money";
+import { convert, fmt } from "../lib/money";
 import { monthLabel } from "../lib/dates";
 import { newId } from "../lib/id";
 import { Ring } from "../components/charts";
@@ -22,7 +22,7 @@ export function Advisor() {
   const h = useMemo(() => health(b, a, today, cur, rates), [b, a, today, cur, rates]);
   const recs = useMemo(() => recommendations(b, a, today, cur, rates), [b, a, today, cur, rates]);
   const salary = b.recurring.find((r) => r.active && r.type === "income");
-  const pay = salary && salary.currency === cur ? salary.amount : a.income;
+  const pay = salary ? convert(salary.amount, salary.currency, cur, rates) : a.income;
   const al = allocation(a, pay);
   const saved = savedSoFar(b, today, cur, rates);
   const proj = projection(saved.total, a.savings, a.needs, [6, 12, 24]);

@@ -4,7 +4,7 @@ import { useApp } from "../state";
 import { budgetProgress, byCategory, cashFlow, inMonth, nextCharge, totals } from "../lib/calc";
 import { insights, spendingMeter, budgetLevel, pct, categoryShares } from "../lib/insights";
 import { daysBetween, nextOnDay, shortDate, monthLabel, monthKey } from "../lib/dates";
-import { convert, fmt } from "../lib/money";
+import { fmt, fmtIn } from "../lib/money";
 import { CashFlowChart, Donut, PaceMeter } from "../components/charts";
 import { Empty, Money, Progress } from "../components/ui";
 import { categoryColor as catColor } from "../lib/categories";
@@ -119,7 +119,7 @@ export function Overview() {
           <div className="card-head"><h2 id="bud-h">Budgets</h2><button className="link" onClick={() => go("budgets")}>Manage</button></div>
           {budgets.length ? budgets.slice(0, 3).map((p) => (
             <div className="budget-row" key={p.budget.id}>
-              <div className="top"><b>{p.budget.category}</b><span className="num">{fmt(p.used, p.budget.currency, { smart: true })} / {fmt(p.budget.limit, p.budget.currency, { smart: true })}</span></div>
+              <div className="top"><b>{p.budget.category}</b><span className="num">{fmtIn(p.used, p.budget.currency, cur, rates, { smart: true })} / {fmtIn(p.budget.limit, p.budget.currency, cur, rates, { smart: true })}</span></div>
               <Progress ratio={p.ratio} level={budgetLevel(p.ratio, b)} label={`${p.budget.category} budget used`} />
             </div>
           )) : <p className="muted" style={{ margin: 0 }}>No budgets yet. <button className="link" style={{ background: "none", border: 0, color: "var(--lime)", fontWeight: 700, padding: 0, font: "inherit" }} onClick={() => go("advisor")}>Let the advisor suggest some</button>.</p>}
@@ -130,13 +130,13 @@ export function Overview() {
             <li className="row">
               <span className="cat-ico" style={{ color: "var(--lime)" }}><CalendarClock size={20} /></span>
               <span style={{ minWidth: 0 }}><span className="title">Payday{salary ? ` · ${salary.label}` : ""}</span><span className="sub">{shortDate(payday)} · in {days} day{days === 1 ? "" : "s"}</span></span>
-              <span className="amt num pos">{salary ? fmt(salary.amount, salary.currency, { smart: true, sign: true }) : ""}</span>
+              <span className="amt num pos">{salary ? fmtIn(salary.amount, salary.currency, cur, rates, { smart: true, sign: true }) : ""}</span>
             </li>
             {upcoming.slice(0, 2).map(({ s, date }) => (
               <li className="row" key={s.id}>
                 <span className="cat-ico" style={{ color: "#b9a6ff" }}><Receipt size={20} /></span>
                 <span style={{ minWidth: 0 }}><span className="title">{s.name}</span><span className="sub">{shortDate(date)} · {s.cycle}</span></span>
-                <span className="amt num">{fmt(-s.amount, s.currency, { smart: true })}{s.currency !== cur && <small>{fmt(convert(s.amount, s.currency, cur, rates), cur, { smart: true })}</small>}</span>
+                <span className="amt num">{fmtIn(-s.amount, s.currency, cur, rates, { smart: true })}{s.cycle === "yearly" ? <small>{fmtIn(s.amount / 12, s.currency, cur, rates, { smart: true })}/mo</small> : null}</span>
               </li>
             ))}
           </ul>

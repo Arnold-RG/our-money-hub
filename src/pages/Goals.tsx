@@ -1,12 +1,12 @@
 import { Plus, Target, CalendarDays } from "lucide-react";
 import { useApp } from "../state";
-import { fmt } from "../lib/money";
+import { fmtIn } from "../lib/money";
 import { daysBetween, shortDate } from "../lib/dates";
 import { Ring } from "../components/charts";
 import { Empty } from "../components/ui";
 
 export function Goals() {
-  const { book, today, openSheet } = useApp();
+  const { book, today, openSheet, cur, rates } = useApp();
   const b = book!;
   return (
     <div className="grid stagger">
@@ -24,10 +24,10 @@ export function Goals() {
                     <Ring ratio={r} label={`${g.name} ${Math.round(r * 100)}% saved`} color={r >= 1 ? "#5eead4" : "#c6f45e"} />
                     <span style={{ minWidth: 0, display: "grid", gap: 3 }}>
                       <span className="title"><span>{g.name}</span>{r >= 1 && <span className="badge">Reached</span>}</span>
-                      <span className="num" style={{ fontWeight: 600 }}>{fmt(g.saved, g.currency, { smart: true })} <span className="dim">of {fmt(g.target, g.currency, { smart: true })}</span></span>
+                      <span className="num" style={{ fontWeight: 600 }}>{fmtIn(g.saved, g.currency, cur, rates, { smart: true })} <span className="dim">of {fmtIn(g.target, g.currency, cur, rates, { smart: true })}</span></span>
                       <span className="sub">
                         {g.due ? <><CalendarDays size={12} style={{ display: "inline", verticalAlign: -1 }} /> {shortDate(g.due)}</> : "No date"}
-                        {left > 0 && monthsLeft ? ` · ${fmt(left / monthsLeft, g.currency, { smart: true })}/month to get there` : ""}
+                        {left > 0 && monthsLeft ? ` · ${fmtIn(left / monthsLeft, g.currency, cur, rates, { smart: true })}/month to get there` : ""}
                       </span>
                     </span>
                   </button>
