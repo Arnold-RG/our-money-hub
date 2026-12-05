@@ -3,7 +3,7 @@ import { useApp } from "../state";
 import { monthlyCost, nextCharge, subscriptionTotals, inMonth, totals } from "../lib/calc";
 import { coverage, subscriptionHints } from "../lib/hints";
 import { categoryColor } from "../lib/categories";
-import { convert, fmt } from "../lib/money";
+import { convert, fmt, fmtBare } from "../lib/money";
 import { shortDate, today as todayIso } from "../lib/dates";
 import { pct } from "../lib/insights";
 import { Empty } from "../components/ui";
@@ -22,8 +22,8 @@ export function Subscriptions() {
       <section className="card hero" aria-label="Subscriptions total">
         <div className="eyebrow">Subscriptions</div>
         <div className="stat-row" style={{ marginTop: 8 }}>
-          <div className="stat"><div className="v num">{fmt(tot.month, cur, { smart: true })}</div><div className="l">per month</div></div>
-          <div className="stat"><div className="v num">{fmt(tot.year, cur, { smart: true })}</div><div className="l">per year</div></div>
+          <div className="stat"><div className="v num">{fmtBare(tot.month, cur, { smart: true })}</div><div className="l">{cur} / month</div></div>
+          <div className="stat"><div className="v num">{fmtBare(tot.year, cur, { smart: true })}</div><div className="l">{cur} / year</div></div>
           <div className="stat"><div className="v num">{income > 0 ? pct(tot.month / income) : b.subscriptions.length}</div><div className="l">{income > 0 ? "of income" : "subscriptions"}</div></div>
         </div>
       </section>

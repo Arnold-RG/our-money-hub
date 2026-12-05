@@ -67,58 +67,25 @@ export function Advisor() {
 
   return (
     <div className="grid stagger">
-      <div className="banner"><Lock size={18} /><div>Worked out on this device from your own entries. Nothing is sent anywhere.</div></div>
-      <div className="two-col">
-        <section className="card" aria-labelledby="hs-h">
-          <div className="score">
-            <Ring ratio={h.score / 100} size={104} label={`Money health score ${h.score} out of 100`} text={`${h.score}`} color={h.score >= 70 ? "#c6f45e" : h.score >= 50 ? "#fbbf24" : "#ff6b6b"} />
-            <div>
-              <div className="eyebrow">Money health · {monthLabel(month)}</div>
-              <h3 id="hs-h">{h.grade}</h3>
-              <p className="muted" style={{ margin: "4px 0 0", fontSize: 13 }}>Score out of 100 from five checks.</p>
-            </div>
+      <section className="card" aria-labelledby="hs-h">
+        <div className="score">
+          <Ring ratio={h.score / 100} size={104} label={`Money health score ${h.score} out of 100`} text={`${h.score}`} color={h.score >= 70 ? "#c6f45e" : h.score >= 50 ? "#fbbf24" : "#ff6b6b"} />
+          <div>
+            <div className="eyebrow">Money health · {monthLabel(month)}</div>
+            <h3 id="hs-h">{h.grade}</h3>
+            <p className="muted" style={{ margin: "4px 0 0", fontSize: 13 }}>Score out of 100 from five checks.</p>
           </div>
-          <ul className="parts">
-            {h.parts.map((p) => (
-              <li key={p.label}>
-                <div className="top"><span>{p.label}</span><span className="num">{p.points}/{p.max}</span></div>
-                <Progress ratio={p.points / p.max} level={p.points / p.max >= 0.75 ? "good" : p.points / p.max >= 0.4 ? "warn" : "alert"} label={`${p.label} score`} />
-                <p>{p.reason}</p>
-              </li>
-            ))}
-          </ul>
-        </section>
-
-        <section className="card" aria-labelledby="sp-h">
-          <div className="card-head"><h2 id="sp-h">Your split vs plan</h2><span className="badge soft">{a.target.needs}/{a.target.wants}/{a.target.savings}</span></div>
-          <div className="split-bars">
-            {rows.map((r) => (
-              <div className="split-row" key={r.key}>
-                <div className="top"><span><b>{r.label}</b> <span className="dim">target {a.target[r.key]}%</span></span><span className="num">{money(r.value)} · <b>{a.actual[r.key]}%</b></span></div>
-                <div className="split-track"><span className="fill" style={{ width: `${Math.min(100, a.actual[r.key])}%`, background: r.color }} /><span className="mark" style={{ left: `${a.target[r.key]}%` }} title={`Target ${a.target[r.key]}%`} /></div>
-              </div>
-            ))}
-            <p className="muted" style={{ margin: 0, fontSize: 13 }}>{a.unassigned >= 0 ? <>Not yet assigned: <b className="num">{money(a.unassigned)}</b></> : <>Over-assigned by <b className="num neg">{money(-a.unassigned)}</b></>}. Needs: {a.cats.filter((c) => c.bucket === "needs").map((c) => c.category).join(", ") || "none"}.</p>
-          </div>
-          <div className="field" style={{ marginTop: 16 }}>
-            <span className="field-label">Plan</span>
-            <div className="filter-row">
-              {PRESETS.map((p) => {
-                const on = p.split.needs === a.target.needs && p.split.wants === a.target.wants && p.split.savings === a.target.savings;
-                return <button key={p.name} type="button" className="pill" aria-pressed={on} onClick={() => setSplit(p.split, `Plan set to ${p.name}`)}>{p.name}</button>;
-              })}
-            </div>
-            <div className="split-edit" style={{ marginTop: 8 }}>
-              {(["needs", "wants", "savings"] as const).map((k) => (
-                <label className="field" key={k}><span style={{ textTransform: "capitalize" }}>{k} %</span><input inputMode="numeric" value={custom[k]} onChange={(e) => setCustom({ ...custom, [k]: Math.min(100, Number(e.target.value.replace(/\D/g, "")) || 0) })} /></label>
-              ))}
-            </div>
-            <button type="button" className="btn secondary small" style={{ marginTop: 8 }} disabled={sum !== 100 || (custom.needs === a.target.needs && custom.wants === a.target.wants)} onClick={() => setSplit(custom, "Custom plan saved")}>
-              {sum === 100 ? "Save custom plan" : `Adds up to ${sum}%, needs 100%`}
-            </button>
-          </div>
-        </section>
-      </div>
+        </div>
+        <ul className="parts">
+          {h.parts.map((p) => (
+            <li key={p.label}>
+              <div className="top"><span>{p.label}</span><span className="num">{p.points}/{p.max}</span></div>
+              <Progress ratio={p.points / p.max} level={p.points / p.max >= 0.75 ? "good" : p.points / p.max >= 0.4 ? "warn" : "alert"} label={`${p.label} score`} />
+              <p>{p.reason}</p>
+            </li>
+          ))}
+        </ul>
+      </section>
 
       <section className="card" aria-labelledby="rc-h">
         <div className="card-head"><h2 id="rc-h"><Lightbulb size={16} style={{ display: "inline", verticalAlign: -3, marginRight: 6 }} />Recommendations</h2><span className="dim" style={{ fontSize: 12.5 }}>Biggest impact first</span></div>
@@ -131,7 +98,37 @@ export function Advisor() {
         ) : <p className="muted" style={{ margin: 0 }}>Nothing to change. Your month matches your plan.</p>}
       </section>
 
-      <div className="two-col even">
+      <section className="card" aria-labelledby="sp-h">
+        <div className="card-head"><h2 id="sp-h">Your split vs plan</h2><span className="badge soft">{a.target.needs}/{a.target.wants}/{a.target.savings}</span></div>
+        <div className="split-bars">
+          {rows.map((r) => (
+            <div className="split-row" key={r.key}>
+              <div className="top"><span><b>{r.label}</b> <span className="dim">target {a.target[r.key]}%</span></span><span className="num">{money(r.value)} · <b>{a.actual[r.key]}%</b></span></div>
+              <div className="split-track"><span className="fill" style={{ width: `${Math.min(100, a.actual[r.key])}%`, background: r.color }} /><span className="mark" style={{ left: `${a.target[r.key]}%` }} title={`Target ${a.target[r.key]}%`} /></div>
+            </div>
+          ))}
+          <p className="muted" style={{ margin: 0, fontSize: 13 }}>{a.unassigned >= 0 ? <>Not yet assigned: <b className="num">{money(a.unassigned)}</b></> : <>Over-assigned by <b className="num neg">{money(-a.unassigned)}</b></>}. Needs: {a.cats.filter((c) => c.bucket === "needs").map((c) => c.category).join(", ") || "none"}.</p>
+        </div>
+        <div className="field" style={{ marginTop: 16 }}>
+          <span className="field-label">Plan</span>
+          <div className="filter-row">
+            {PRESETS.map((p) => {
+              const on = p.split.needs === a.target.needs && p.split.wants === a.target.wants && p.split.savings === a.target.savings;
+              return <button key={p.name} type="button" className="pill" aria-pressed={on} onClick={() => setSplit(p.split, `Plan set to ${p.name}`)}>{p.name}</button>;
+            })}
+          </div>
+          <div className="split-edit" style={{ marginTop: 8 }}>
+            {(["needs", "wants", "savings"] as const).map((k) => (
+              <label className="field" key={k}><span style={{ textTransform: "capitalize" }}>{k} %</span><input inputMode="numeric" value={custom[k]} onChange={(e) => setCustom({ ...custom, [k]: Math.min(100, Number(e.target.value.replace(/\D/g, "")) || 0) })} /></label>
+            ))}
+          </div>
+          <button type="button" className="btn secondary small" style={{ marginTop: 8 }} disabled={sum !== 100 || (custom.needs === a.target.needs && custom.wants === a.target.wants)} onClick={() => setSplit(custom, "Custom plan saved")}>
+            {sum === 100 ? "Save custom plan" : `Adds up to ${sum}%, needs 100%`}
+          </button>
+        </div>
+      </section>
+
+      <div className="two-col even stack">
         <section className="card" aria-labelledby="al-h">
           <div className="card-head"><h2 id="al-h">Ideal use of your {money(pay)} payday</h2></div>
           <div className="alloc">
@@ -196,6 +193,8 @@ export function Advisor() {
           <button type="button" className="btn primary" onClick={applyBudgets}><Check size={17} />Apply as monthly budgets</button>
         </div>
       </section>
+
+      <div className="banner" style={{ marginBottom: 0 }}><Lock size={18} /><div>Worked out on this device from your own entries. Nothing is sent anywhere.</div></div>
     </div>
   );
 }

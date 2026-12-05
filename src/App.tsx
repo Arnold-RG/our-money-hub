@@ -90,7 +90,7 @@ function Shell() {
       </aside>
       <main className="main" id="main" tabIndex={-1}>
         <header className={`topbar${scrolled ? " scrolled" : ""}`}>
-          <h1 className="page-title">{route === "advisor" ? <><span className="t-long">Budget </span>Advisor</> : TITLES[route]}</h1>
+          <h1 className="page-title">{route === "advisor" ? <><span className="t-long">Budget </span>Advisor</> : route === "subscriptions" ? <><span className="t-long">Subscriptions</span><span className="t-short">Recurring</span></> : TITLES[route]}</h1>
           <div className="topbar-actions">
             {monthPages.includes(route) && <MonthSwitch month={month} setMonth={setMonth} />}
             <button type="button" className="chip-btn" onClick={() => openSheet({ kind: "currency" })} aria-label={`Show totals in ${cur}. Change currency`}>{cur}</button>
