@@ -46,7 +46,7 @@ function nf(cur: Currency, compact: boolean, whole: boolean): Intl.NumberFormat 
 export function fmt(amount: number, cur: Currency, opts: { smart?: boolean; compact?: boolean; sign?: boolean } = {}): string {
   if (!Number.isFinite(amount)) return "—";
   const whole = !!opts.smart && Math.abs(amount - Math.round(amount)) < 0.005;
-  const compact = !!opts.compact && Math.abs(amount) >= 100000;
+  const compact = !!opts.compact && Math.abs(amount) >= 10_000_000;
   const s = nf(cur, compact, whole).format(Math.abs(amount));
   const sign = amount < 0 ? "−" : opts.sign && amount > 0 ? "+" : "";
   return sign + s;
@@ -61,11 +61,18 @@ export function parseAmount(v: string): number | null {
   return Math.round(n * 100) / 100;
 }
 
+export type FmtOpts = { smart?: boolean; compact?: boolean; sign?: boolean };
+
+/** Format an amount stored in `from` into the selected display currency. Does not mutate the original. */
+export function fmtIn(amount: number, from: Currency, to: Currency, rates: Rates, opts: FmtOpts = {}): string {
+  return fmt(convert(amount, from, to, rates), to, opts);
+}
+
 /** Number only, no currency symbol (for tight spaces where the currency is shown elsewhere). */
 const bareCache = new Map<string, Intl.NumberFormat>();
 export function fmtBare(amount: number, cur: Currency, opts: { smart?: boolean } = {}): string {
   if (!Number.isFinite(amount)) return "—";
-  const compact = Math.abs(amount) >= 100000;
+  const compact = Math.abs(amount) >= 10_000_000;
   const whole = !!opts.smart && Math.abs(amount - Math.round(amount)) < 0.005;
   const d = whole ? 0 : decimals(cur);
   const k = `${cur}|${compact}|${d}`;
@@ -76,3 +83,8 @@ export function fmtBare(amount: number, cur: Currency, opts: { smart?: boolean }
   }
   return (amount < 0 ? "−" : "") + f.format(Math.abs(amount));
 }
+
+export function fmtBareIn(amount: number, from: Currency, to: Currency, rates: Rates, opts: { smart?: boolean } = {}): string {
+  return fmtBare(convert(amount, from, to, rates), to, opts);
+}
+

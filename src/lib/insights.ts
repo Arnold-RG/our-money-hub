@@ -177,7 +177,7 @@ export function insights(book: Book, key: string, todayIso: string, to: Currency
         id: `b:${p.budget.id}:${key}`,
         level: r >= th.budgetAlert ? "alert" : "warn",
         title: r >= 100 ? `${p.budget.category} is over budget` : `${p.budget.category} has used ${Math.round(r)}% of its budget`,
-        body: `${fmt(p.used, p.budget.currency, { smart: true })} of ${fmt(p.budget.limit, p.budget.currency, { smart: true })}.`,
+        body: `${fmt(convert(p.used, p.budget.currency, to, rates), to, { smart: true })} of ${fmt(convert(p.budget.limit, p.budget.currency, to, rates), to, { smart: true })}.`,
       });
     }
   }

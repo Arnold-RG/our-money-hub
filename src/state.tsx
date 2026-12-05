@@ -1,7 +1,7 @@
 import { createContext, useCallback, useContext, useEffect, useMemo, useRef, useState, type ReactNode } from "react";
 import { loadBook, saveBook } from "./lib/store";
 import { postRecurring } from "./lib/recurring";
-import { loadRates, type FxResult } from "./lib/fx";
+import { loadRates, readCachedFx, type FxResult } from "./lib/fx";
 import { monthKey, today as todayIso } from "./lib/dates";
 import type { Book, Currency, Entry, Subscription, Budget, Goal, RecurringRule } from "./lib/types";
 import type { Rates } from "./lib/money";
@@ -64,7 +64,7 @@ export function AppProvider({ children }: { children: ReactNode }) {
   const [month, setMonth] = useState(monthKey(todayIso()));
   const [sheet, setSheet] = useState<SheetState>(null);
   const [toasts, setToasts] = useState<Toast[]>([]);
-  const [fx, setFx] = useState<FxResult | null>(null);
+  const [fx, setFx] = useState<FxResult | null>(() => readCachedFx(storage));
   const [saveError, setSaveError] = useState(false);
   const tid = useRef(1);
 

@@ -1,7 +1,7 @@
 import { useMemo, useState, type FormEvent } from "react";
 import { Trash2, Repeat } from "lucide-react";
 import { useApp } from "../state";
-import { CURRENCIES, CURRENCY_NAMES, fmt, parseAmount } from "../lib/money";
+import { CURRENCIES, CURRENCY_NAMES, convert, fmt, parseAmount } from "../lib/money";
 import { categoriesFor, categoryColor } from "../lib/categories";
 import { newId } from "../lib/id";
 import { monthKey, today as todayIso } from "../lib/dates";
@@ -14,6 +14,9 @@ function useConfirm() {
 }
 
 function AmountInput({ amount, setAmount, currency, setCurrency, err, label = "Amount" }: { amount: string; setAmount: (v: string) => void; currency: Currency; setCurrency: (c: Currency) => void; err?: string; label?: string }) {
+  const { cur, rates } = useApp();
+  const n = parseAmount(amount);
+  const hint = n != null && currency !== cur ? `≈ ${fmt(convert(n, currency, cur, rates), cur, { smart: true })} in totals` : null;
   return (
     <div className="field">
       <span id="amt-l">{label}</span>
@@ -23,6 +26,7 @@ function AmountInput({ amount, setAmount, currency, setCurrency, err, label = "A
           {CURRENCIES.map((c) => <option key={c} value={c}>{c}</option>)}
         </select>
       </div>
+      {hint && <span className="dim" style={{ fontSize: 13 }}>{hint}</span>}
       {err && <span className="err" role="alert">{err}</span>}
     </div>
   );

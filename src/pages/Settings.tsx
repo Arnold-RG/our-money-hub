@@ -1,7 +1,7 @@
 import { useRef, useState, type ChangeEvent } from "react";
 import { Lock, Download, Upload, RefreshCw, Plus, Repeat, Bell, History, Trash2 } from "lucide-react";
 import { useApp } from "../state";
-import { CURRENCIES, fmt } from "../lib/money";
+import { CURRENCIES, fmt, fmtIn } from "../lib/money";
 import { emptyBook, exportJson, importJson, LEGACY_BACKUP_KEY, migrateLegacy, DEFAULT_THRESHOLDS, STORE_KEY } from "../lib/store";
 import { shortDate, today as todayIso } from "../lib/dates";
 import { Switch } from "../components/ui";
@@ -20,7 +20,7 @@ const THR: { key: keyof Thresholds; label: string; help: string }[] = [
 ];
 
 export function Settings() {
-  const { book, update, replace, fx, refreshFx, openSheet, toast } = useApp();
+  const { book, update, replace, fx, refreshFx, openSheet, toast, cur, rates } = useApp();
   const b = book!;
   const file = useRef<HTMLInputElement>(null);
   const [armErase, setArmErase] = useState(false);
@@ -109,8 +109,8 @@ export function Settings() {
                 <li key={r.id}>
                   <button type="button" className="row" onClick={() => openSheet({ kind: "rule", item: r })} aria-label={`${r.label}. Edit`}>
                     <span className="cat-ico" style={{ color: r.type === "income" ? "var(--income)" : r.type === "saving" ? "var(--saving)" : "var(--expense)" }}><Repeat size={17} /></span>
-                    <span style={{ minWidth: 0 }}><span className="title"><span>{r.label}</span>{!r.active && <span className="badge soft">Paused</span>}</span><span className="sub">Every month on day {r.day} · {r.category}</span></span>
-                    <span className={`amt num ${r.type === "income" ? "pos" : r.type === "saving" ? "sav" : "neg"}`}>{fmt((r.type === "income" ? 1 : -1) * r.amount, r.currency, { smart: true, sign: true })}</span>
+                    <span style={{ minWidth: 0 }}><span className="title"><span>{r.label}</span>{!r.active && <span className="badge soft">Paused</span>}</span><span className="sub">Every month on day {r.day}</span></span>
+                    <span className={`amt num ${r.type === "income" ? "pos" : r.type === "saving" ? "sav" : "neg"}`}>{fmtIn((r.type === "income" ? 1 : -1) * r.amount, r.currency, cur, rates, { smart: true, sign: true })}</span>
                   </button>
                 </li>
               ))}

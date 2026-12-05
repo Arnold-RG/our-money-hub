@@ -1,6 +1,6 @@
 import { Repeat } from "lucide-react";
 import { CatIcon, LevelIcon } from "../components/ui";
-import { fmt } from "../lib/money";
+import { fmtIn } from "../lib/money";
 import { shortDate } from "../lib/dates";
 import type { Entry } from "../lib/types";
 import type { Insight } from "../lib/insights";
@@ -10,19 +10,16 @@ export function EntryRow({ e, showDate = false }: { e: Entry; showDate?: boolean
   const { openSheet, cur, rates } = useApp();
   const sign = e.type === "income" ? 1 : -1;
   const cls = e.type === "income" ? "pos" : e.type === "saving" ? "sav" : "neg";
-  const conv = e.currency !== cur && rates[e.currency] != null;
+  const shown = fmtIn(sign * e.amount, e.currency, cur, rates, { smart: true, sign: true });
   return (
     <li>
-      <button type="button" className="row" onClick={() => openSheet({ kind: "entry", entry: e })} aria-label={`${e.label}, ${fmt(e.amount, e.currency)}, ${shortDate(e.date)}. Edit`}>
+      <button type="button" className="row" onClick={() => openSheet({ kind: "entry", entry: e })} aria-label={`${e.label}, ${shown}, ${shortDate(e.date)}. Edit`}>
         <CatIcon category={e.category} />
         <span style={{ minWidth: 0 }}>
           <span className="title"><span>{e.label}</span>{e.recurringId && <Repeat size={13} className="dim" aria-label="Repeats monthly" />}</span>
           <span className="sub">{showDate ? `${shortDate(e.date)} · ` : ""}{e.category}{e.account ? ` · ${e.account}` : ""}</span>
         </span>
-        <span className={`amt num ${cls}`}>
-          {fmt(sign * e.amount, e.currency, { smart: true, sign: true })}
-          {conv && <small>{e.type === "saving" ? "saved" : ""}</small>}
-        </span>
+        <span className={`amt num ${cls}`}>{shown}</span>
       </button>
     </li>
   );
@@ -53,7 +50,7 @@ export function AlertBanner({ items, onOpen }: { items: Insight[]; onOpen?: () =
         <b>{top.title}</b>
         <small>{hot.length > 1 ? `${hot.length - 1} more alert${hot.length > 2 ? "s" : ""} below` : top.body}</small>
       </div>
-      {onOpen && <button type="button" className="btn small secondary" onClick={onOpen}>View</button>}
+      {onOpen && <button className="btn small secondary" type="button" onClick={onOpen}>View</button>}
     </div>
   );
 }

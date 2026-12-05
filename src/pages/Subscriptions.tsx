@@ -3,7 +3,7 @@ import { useApp } from "../state";
 import { monthlyCost, nextCharge, subscriptionTotals, inMonth, totals } from "../lib/calc";
 import { coverage, subscriptionHints } from "../lib/hints";
 import { categoryColor } from "../lib/categories";
-import { convert, fmt, fmtBare } from "../lib/money";
+import { convert, fmtIn, fmtBare } from "../lib/money";
 import { shortDate, today as todayIso } from "../lib/dates";
 import { pct } from "../lib/insights";
 import { Empty } from "../components/ui";
@@ -54,13 +54,13 @@ export function Subscriptions() {
               const inEntry = cov.get(s.id);
               return (
                 <li key={s.id}>
-                  <button type="button" className="row" style={{ gridTemplateColumns: "44px minmax(0,1fr) auto" }} onClick={() => openSheet({ kind: "subscription", item: s })} aria-label={`${s.name}, ${fmt(s.amount, s.currency)} ${s.cycle}. Edit`}>
+                  <button type="button" className="row" style={{ gridTemplateColumns: "44px minmax(0,1fr) auto" }} onClick={() => openSheet({ kind: "subscription", item: s })} aria-label={`${s.name}, ${fmtIn(s.amount, s.currency, cur, rates, { smart: true })} ${s.cycle}. Edit`}>
                     <span className="logo-tile" style={{ background: c }}>{s.name.trim().charAt(0).toUpperCase()}</span>
                     <span style={{ minWidth: 0 }}>
                       <span className="title"><span>{s.name}</span>{inEntry && <span className="badge soft" title={`Included in “${inEntry.label}”`}><Link2 size={11} />in “{inEntry.label}”</span>}</span>
                       <span className="sub">{pct(share)} of total · next {shortDate(nextCharge(s, today)).replace(/ \d{4}$/, "")}{s.cycle === "yearly" ? " · yearly" : ""}</span>
                     </span>
-                    <span className="amt num">{fmt(s.amount, s.currency, { smart: true })}{s.currency !== cur ? <small>≈ {fmt(m, cur, { smart: true })}/mo</small> : s.cycle === "yearly" ? <small>{fmt(m, cur, { smart: true })}/mo</small> : null}</span>
+                    <span className="amt num">{fmtIn(s.cycle === "yearly" ? monthlyCost(s) : s.amount, s.currency, cur, rates, { smart: true })}{s.cycle === "yearly" ? <small>yearly</small> : null}</span>
                   </button>
                 </li>
               );
