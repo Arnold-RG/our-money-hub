@@ -1,15 +1,34 @@
 {
   "name": "our-money-hub",
-  "version": "3.0.0",
+  "version": "4.0.0",
   "private": true,
-  "description": "Our Money Hub: a static money dashboard with sample data, live exchange rates and public GitHub projects. Created by Arnold Rurangwa / Arnova Group.",
+  "description": "Our Money Hub: a private money planner that keeps your data on your own device. Created by Arnold Rurangwa / Arnova Group.",
   "author": "Arnold Rurangwa / Arnova Group",
   "type": "module",
-  "engines": { "node": ">=20" },
+  "engines": {
+    "node": ">=20"
+  },
   "scripts": {
+    "dev": "vite --host",
     "build": "node scripts/build.mjs",
-    "test": "node --test tests/*.test.mjs",
-    "snapshot": "node scripts/snapshot-fx.mjs && node scripts/snapshot-projects.mjs",
-    "serve": "python3 -m http.server 4321 --directory site"
+    "preview": "vite preview --host --port 4321",
+    "test": "vitest run",
+    "snapshot": "node scripts/snapshot-fx.mjs"
+  },
+  "dependencies": {
+    "@fontsource-variable/inter": "^5.3.0",
+    "@fontsource-variable/space-grotesk": "^5.3.0",
+    "lucide-react": "^1.88.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.11",
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.3.1",
+    "typescript": "^7.0.2",
+    "vite": "^8.4.1",
+    "vitest": "^5.1.2"
   }
 }

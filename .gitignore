@@ -33,3 +33,7 @@ exports/
 *.sql.gz
 *.bak
 *.db
+
+# local QA output
+/qa-output/
+*.tsbuildinfo
