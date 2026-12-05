@@ -2,6 +2,21 @@
  "user": "Arnold-RG",
  "repos": [
   {
+   "name": "Arnold-RG",
+   "full_name": "Arnold-RG/Arnold-RG",
+   "html_url": "https://github.com/Arnold-RG/Arnold-RG",
+   "homepage": "https://arnold-rg.github.io/Arnold-RG/",
+   "description": "Computer Engineer. Public profile for Arnold Rurangwa — software, Linux, IT support, and cybersecurity / SOC.",
+   "language": "HTML",
+   "fork": false,
+   "archived": false,
+   "default_branch": "main",
+   "open_issues_count": 5,
+   "stargazers_count": 0,
+   "pushed_at": "2026-12-05T11:56:37Z",
+   "updated_at": "2026-11-14T15:17:12Z"
+  },
+  {
    "name": "worldshield-soc",
    "full_name": "Arnold-RG/worldshield-soc",
    "html_url": "https://github.com/Arnold-RG/worldshield-soc",
@@ -13,7 +28,7 @@
    "default_branch": "main",
    "open_issues_count": 3,
    "stargazers_count": 0,
-   "pushed_at": "2026-12-05T00:59:44Z",
+   "pushed_at": "2026-12-05T09:07:31Z",
    "updated_at": "2026-11-13T00:41:21Z"
   },
   {
@@ -28,23 +43,38 @@
    "default_branch": "main",
    "open_issues_count": 0,
    "stargazers_count": 0,
-   "pushed_at": "2026-12-04T22:30:16Z",
+   "pushed_at": "2026-12-05T07:43:54Z",
    "updated_at": "2026-12-02T23:44:12Z"
   },
   {
-   "name": "Arnold-RG",
-   "full_name": "Arnold-RG/Arnold-RG",
-   "html_url": "https://github.com/Arnold-RG/Arnold-RG",
-   "homepage": "https://arnold-rg.github.io/Arnold-RG/",
-   "description": "Computer Engineer. Public profile for Arnold Rurangwa — software, Linux, IT support, and cybersecurity / SOC.",
+   "name": "arnold-portfolio",
+   "full_name": "Arnold-RG/arnold-portfolio",
+   "html_url": "https://github.com/Arnold-RG/arnold-portfolio",
+   "homepage": "https://arnold-rg.github.io/arnold-portfolio/",
+   "description": "Engineering portfolio for a computer engineer: software, cybersecurity, networks, and applied machine learning.",
    "language": "HTML",
    "fork": false,
    "archived": false,
    "default_branch": "main",
-   "open_issues_count": 5,
+   "open_issues_count": 2,
    "stargazers_count": 0,
-   "pushed_at": "2026-12-04T20:50:31Z",
-   "updated_at": "2026-11-14T15:17:12Z"
+   "pushed_at": "2026-12-05T04:50:58Z",
+   "updated_at": "2026-12-05T04:46:08Z"
+  },
+  {
+   "name": "our-money-hub",
+   "full_name": "Arnold-RG/our-money-hub",
+   "html_url": "https://github.com/Arnold-RG/our-money-hub",
+   "homepage": "https://arnova-omh-live.onrender.com",
+   "description": null,
+   "language": "JavaScript",
+   "fork": false,
+   "archived": false,
+   "default_branch": "main",
+   "open_issues_count": 0,
+   "stargazers_count": 0,
+   "pushed_at": "2026-12-05T01:02:00Z",
+   "updated_at": "2026-12-02T23:44:33Z"
   },
   {
    "name": "hamwe",
@@ -60,21 +90,6 @@
    "stargazers_count": 0,
    "pushed_at": "2026-12-04T20:44:21Z",
    "updated_at": "2026-11-13T11:00:25Z"
-  },
-  {
-   "name": "our-money-hub",
-   "full_name": "Arnold-RG/our-money-hub",
-   "html_url": "https://github.com/Arnold-RG/our-money-hub",
-   "homepage": "https://arnova-omh-live.onrender.com",
-   "description": null,
-   "language": "JavaScript",
-   "fork": false,
-   "archived": false,
-   "default_branch": "main",
-   "open_issues_count": 0,
-   "stargazers_count": 0,
-   "pushed_at": "2026-12-04T14:57:55Z",
-   "updated_at": "2026-12-02T23:44:33Z"
   },
   {
    "name": "2daymovie",
@@ -105,21 +120,6 @@
    "stargazers_count": 0,
    "pushed_at": "2026-12-01T22:54:13Z",
    "updated_at": "2026-11-13T00:39:19Z"
-  },
-  {
-   "name": "arnold-portfolio",
-   "full_name": "Arnold-RG/arnold-portfolio",
-   "html_url": "https://github.com/Arnold-RG/arnold-portfolio",
-   "homepage": "https://arnold-rg.github.io/arnold-portfolio/",
-   "description": "Engineering folio and resume for a computer engineer: software, cybersecurity, networks, and applied machine learning.",
-   "language": "HTML",
-   "fork": false,
-   "archived": false,
-   "default_branch": "main",
-   "open_issues_count": 2,
-   "stargazers_count": 0,
-   "pushed_at": "2026-12-01T01:46:10Z",
-   "updated_at": "2026-11-13T11:00:23Z"
   },
   {
    "name": "STANS",
@@ -333,141 +333,24 @@
   }
  ],
  "details": {
-  "worldshield-soc": {
-   "pushed_at": "2026-12-05T00:59:44Z",
-   "open_issues_count": 3,
-   "commits": [
-    {
-     "sha": "338c0ea",
-     "message": "Update the public feed cache and SOC report",
-     "date": "2026-12-05T00:59:43Z",
-     "html_url": "https://github.com/Arnold-RG/worldshield-soc/commit/338c0ea1806fbc175889b042d2c3749b09e589fc",
-     "author": "automation"
-    },
-    {
-     "sha": "f22223f",
-     "message": "Update the public feed cache and SOC report",
-     "date": "2026-12-04T18:00:42Z",
-     "html_url": "https://github.com/Arnold-RG/worldshield-soc/commit/f22223f69f0769c446ff5187664fce8963272e5d",
-     "author": "automation"
-    },
-    {
-     "sha": "b306a3b",
-     "message": "Update the public feed cache and SOC report",
-     "date": "2026-12-04T09:02:02Z",
-     "html_url": "https://github.com/Arnold-RG/worldshield-soc/commit/b306a3b5bc299c990487fa7783832d5046e346c9",
-     "author": "automation"
-    },
-    {
-     "sha": "c6fbafe",
-     "message": "Update the public feed cache and SOC report",
-     "date": "2026-12-03T16:37:24Z",
-     "html_url": "https://github.com/Arnold-RG/worldshield-soc/commit/c6fbafe1855b0faa4630de40f9c6240ac75432bf",
-     "author": "automation"
-    },
-    {
-     "sha": "da3b071",
-     "message": "Update the public feed cache and SOC report",
-     "date": "2026-12-02T14:10:38Z",
-     "html_url": "https://github.com/Arnold-RG/worldshield-soc/commit/da3b07156e615e9a82ec0f91331d6f7a4a30244a",
-     "author": "automation"
-    }
-   ],
-   "issues": [],
-   "pulls": [
-    {
-     "number": 15,
-     "title": "security: require draft review for generated SOC updates",
-     "html_url": "https://github.com/Arnold-RG/worldshield-soc/pull/15",
-     "created_at": "2026-11-23T07:24:22Z",
-     "draft": true,
-     "author": "Arnold-RG"
-    },
-    {
-     "number": 14,
-     "title": "chore(deps): bump actions/deploy-pages from 4 to 5",
-     "html_url": "https://github.com/Arnold-RG/worldshield-soc/pull/14",
-     "created_at": "2026-11-19T13:17:10Z",
-     "draft": false,
-     "author": "automation"
-    },
-    {
-     "number": 13,
-     "title": "chore(deps): bump actions/upload-pages-artifact from 3 to 5",
-     "html_url": "https://github.com/Arnold-RG/worldshield-soc/pull/13",
-     "created_at": "2026-11-19T13:17:07Z",
-     "draft": false,
-     "author": "automation"
-    }
-   ],
-   "ci": {
-    "name": "Push on main",
-    "status": "completed",
-    "conclusion": "success",
-    "html_url": "https://github.com/Arnold-RG/worldshield-soc/actions/runs/47458333707",
-    "created_at": "2026-12-05T00:59:46Z",
-    "branch": "main"
-   },
-   "fetchedAt": "2026-12-05T01:01:43.147Z",
-   "schema": 2
-  },
-  "ragi": {
-   "pushed_at": "2026-12-04T22:30:16Z",
-   "open_issues_count": 0,
-   "issues": [],
-   "pulls": [],
-   "commits": [
-    {
-     "sha": "b9da215",
-     "message": "What's new: refreshed the projects snapshot",
-     "date": "2026-12-04T22:30:15Z",
-     "html_url": "https://github.com/Arnold-RG/ragi/commit/b9da2154ccd86820ab722a76ff70761b0b6d1232",
-     "author": "automation"
-    },
-    {
-     "sha": "c4b0f61",
-     "message": "What's new: refreshed the projects snapshot",
-     "date": "2026-12-04T13:47:53Z",
-     "html_url": "https://github.com/Arnold-RG/ragi/commit/c4b0f61e13100c64e45c78cbc052c570d9ea69ec",
-     "author": "automation"
-    },
-    {
-     "sha": "3fa97e1",
-     "message": "What's new: refreshed the projects snapshot",
-     "date": "2026-12-04T01:04:44Z",
-     "html_url": "https://github.com/Arnold-RG/ragi/commit/3fa97e1108e4f3e968ca41c7f7d37a1c33bdf4f7",
-     "author": "automation"
-    },
-    {
-     "sha": "9b8ed01",
-     "message": "Merge pull request #1 from Arnold-RG/simple-redesign",
-     "date": "2026-12-02T22:44:06Z",
-     "html_url": "https://github.com/Arnold-RG/ragi/commit/9b8ed0185faee860af766abe67e9bfc7c98a931b",
-     "author": "Arnold-RG"
-    },
-    {
-     "sha": "3d7b42e",
-     "message": "What's new: bot accounts show as \"automation\"",
-     "date": "2026-12-02T22:00:11Z",
-     "html_url": "https://github.com/Arnold-RG/ragi/commit/3d7b42e4214f060e64914f07797f29bf625660b8",
-     "author": "Arnold-RG"
-    }
-   ],
-   "ci": {
-    "name": "projects-data",
-    "status": "completed",
-    "conclusion": "success",
-    "html_url": "https://github.com/Arnold-RG/ragi/actions/runs/47438653234",
-    "created_at": "2026-12-04T22:29:54Z",
-    "branch": "main"
-   },
-   "fetchedAt": "2026-12-05T01:01:43.147Z",
-   "schema": 2
-  },
   "Arnold-RG": {
-   "pushed_at": "2026-12-04T20:50:31Z",
+   "pushed_at": "2026-12-05T11:56:37Z",
    "open_issues_count": 5,
    "commits": [
+    {
+     "sha": "cb7ff30",
+     "message": "Update repository index",
+     "date": "2026-12-05T11:56:36Z",
+     "html_url": "https://github.com/Arnold-RG/Arnold-RG/commit/cb7ff3045601f8e8c4015f64c12319fcb3b9d9d1",
+     "author": "Arnold-RG"
+    },
+    {
+     "sha": "92d6a16",
+     "message": "Update repository index",
+     "date": "2026-12-05T02:54:43Z",
+     "html_url": "https://github.com/Arnold-RG/Arnold-RG/commit/92d6a16fd813a2267b08de79092105bfccd63ce8",
+     "author": "Arnold-RG"
+    },
     {
      "sha": "632d2e6",
      "message": "Update repository index",
@@ -487,20 +370,6 @@
      "message": "Update repository index",
      "date": "2026-12-03T17:18:57Z",
      "html_url": "https://github.com/Arnold-RG/Arnold-RG/commit/efc54f2cdaf53438e8e92ed379e7f346e8109e39",
-     "author": "Arnold-RG"
-    },
-    {
-     "sha": "8fcf597",
-     "message": "Update repository index",
-     "date": "2026-12-02T15:08:29Z",
-     "html_url": "https://github.com/Arnold-RG/Arnold-RG/commit/8fcf5974df44834d04bc4f92659752dce4a65868",
-     "author": "Arnold-RG"
-    },
-    {
-     "sha": "ae8753b",
-     "message": "Update repository index",
-     "date": "2026-12-01T16:04:52Z",
-     "html_url": "https://github.com/Arnold-RG/Arnold-RG/commit/ae8753bb63fec1d63b5b8634a0032dadd027a408",
      "author": "Arnold-RG"
     }
    ],
@@ -548,14 +417,268 @@
     }
    ],
    "ci": {
-    "name": "pages build and deployment",
+    "name": "Update profile dashboard",
     "status": "completed",
-    "conclusion": "success",
-    "html_url": "https://github.com/Arnold-RG/Arnold-RG/actions/runs/47422659098",
-    "created_at": "2026-12-04T20:50:33Z",
+    "conclusion": "skipped",
+    "html_url": "https://github.com/Arnold-RG/Arnold-RG/actions/runs/47533031656",
+    "created_at": "2026-12-05T14:53:14Z",
     "branch": "main"
    },
-   "fetchedAt": "2026-12-05T01:01:43.147Z",
+   "fetchedAt": "2026-12-05T15:43:40.941Z",
+   "schema": 2
+  },
+  "worldshield-soc": {
+   "pushed_at": "2026-12-05T09:07:31Z",
+   "open_issues_count": 3,
+   "commits": [
+    {
+     "sha": "dd8f215",
+     "message": "Update the public feed cache and SOC report",
+     "date": "2026-12-05T09:07:29Z",
+     "html_url": "https://github.com/Arnold-RG/worldshield-soc/commit/dd8f215d5ffb665d061407182caf5a0468218e87",
+     "author": "automation"
+    },
+    {
+     "sha": "338c0ea",
+     "message": "Update the public feed cache and SOC report",
+     "date": "2026-12-05T00:59:43Z",
+     "html_url": "https://github.com/Arnold-RG/worldshield-soc/commit/338c0ea1806fbc175889b042d2c3749b09e589fc",
+     "author": "automation"
+    },
+    {
+     "sha": "f22223f",
+     "message": "Update the public feed cache and SOC report",
+     "date": "2026-12-04T18:00:42Z",
+     "html_url": "https://github.com/Arnold-RG/worldshield-soc/commit/f22223f69f0769c446ff5187664fce8963272e5d",
+     "author": "automation"
+    },
+    {
+     "sha": "b306a3b",
+     "message": "Update the public feed cache and SOC report",
+     "date": "2026-12-04T09:02:02Z",
+     "html_url": "https://github.com/Arnold-RG/worldshield-soc/commit/b306a3b5bc299c990487fa7783832d5046e346c9",
+     "author": "automation"
+    },
+    {
+     "sha": "c6fbafe",
+     "message": "Update the public feed cache and SOC report",
+     "date": "2026-12-03T16:37:24Z",
+     "html_url": "https://github.com/Arnold-RG/worldshield-soc/commit/c6fbafe1855b0faa4630de40f9c6240ac75432bf",
+     "author": "automation"
+    }
+   ],
+   "issues": [],
+   "pulls": [
+    {
+     "number": 15,
+     "title": "security: require draft review for generated SOC updates",
+     "html_url": "https://github.com/Arnold-RG/worldshield-soc/pull/15",
+     "created_at": "2026-11-23T07:24:22Z",
+     "draft": true,
+     "author": "Arnold-RG"
+    },
+    {
+     "number": 14,
+     "title": "chore(deps): bump actions/deploy-pages from 4 to 5",
+     "html_url": "https://github.com/Arnold-RG/worldshield-soc/pull/14",
+     "created_at": "2026-11-19T13:17:10Z",
+     "draft": false,
+     "author": "automation"
+    },
+    {
+     "number": 13,
+     "title": "chore(deps): bump actions/upload-pages-artifact from 3 to 5",
+     "html_url": "https://github.com/Arnold-RG/worldshield-soc/pull/13",
+     "created_at": "2026-11-19T13:17:07Z",
+     "draft": false,
+     "author": "automation"
+    }
+   ],
+   "ci": {
+    "name": "Push on main",
+    "status": "completed",
+    "conclusion": "success",
+    "html_url": "https://github.com/Arnold-RG/worldshield-soc/actions/runs/47502603794",
+    "created_at": "2026-12-05T09:07:33Z",
+    "branch": "main"
+   },
+   "fetchedAt": "2026-12-05T15:43:40.941Z",
+   "schema": 2
+  },
+  "ragi": {
+   "pushed_at": "2026-12-05T07:43:54Z",
+   "open_issues_count": 0,
+   "issues": [],
+   "pulls": [],
+   "commits": [
+    {
+     "sha": "5c99a9c",
+     "message": "What's new: refreshed the projects snapshot",
+     "date": "2026-12-05T07:43:53Z",
+     "html_url": "https://github.com/Arnold-RG/ragi/commit/5c99a9c38f28413db3dddfd4b8d2a5148759b4a4",
+     "author": "automation"
+    },
+    {
+     "sha": "b9da215",
+     "message": "What's new: refreshed the projects snapshot",
+     "date": "2026-12-04T22:30:15Z",
+     "html_url": "https://github.com/Arnold-RG/ragi/commit/b9da2154ccd86820ab722a76ff70761b0b6d1232",
+     "author": "automation"
+    },
+    {
+     "sha": "c4b0f61",
+     "message": "What's new: refreshed the projects snapshot",
+     "date": "2026-12-04T13:47:53Z",
+     "html_url": "https://github.com/Arnold-RG/ragi/commit/c4b0f61e13100c64e45c78cbc052c570d9ea69ec",
+     "author": "automation"
+    },
+    {
+     "sha": "3fa97e1",
+     "message": "What's new: refreshed the projects snapshot",
+     "date": "2026-12-04T01:04:44Z",
+     "html_url": "https://github.com/Arnold-RG/ragi/commit/3fa97e1108e4f3e968ca41c7f7d37a1c33bdf4f7",
+     "author": "automation"
+    },
+    {
+     "sha": "9b8ed01",
+     "message": "Merge pull request #1 from Arnold-RG/simple-redesign",
+     "date": "2026-12-02T22:44:06Z",
+     "html_url": "https://github.com/Arnold-RG/ragi/commit/9b8ed0185faee860af766abe67e9bfc7c98a931b",
+     "author": "Arnold-RG"
+    }
+   ],
+   "ci": {
+    "name": "projects-data",
+    "status": "completed",
+    "conclusion": "success",
+    "html_url": "https://github.com/Arnold-RG/ragi/actions/runs/47495483522",
+    "created_at": "2026-12-05T07:43:33Z",
+    "branch": "main"
+   },
+   "fetchedAt": "2026-12-05T15:43:40.941Z",
+   "schema": 2
+  },
+  "arnold-portfolio": {
+   "pushed_at": "2026-12-05T04:50:58Z",
+   "open_issues_count": 2,
+   "commits": [
+    {
+     "sha": "003d0f8",
+     "message": "What's new: removed the last resume mentions from the portfolio",
+     "date": "2026-12-05T04:50:58Z",
+     "html_url": "https://github.com/Arnold-RG/arnold-portfolio/commit/003d0f8db89dc6525d2b8831539bd56c8610c7ce",
+     "author": "Arnold-RG"
+    },
+    {
+     "sha": "7381de9",
+     "message": "What's new: Remove the leftover résumé wording, unused resume button styles, and resume-named test fixture from the portfolio.",
+     "date": "2026-12-05T04:44:50Z",
+     "html_url": "https://github.com/Arnold-RG/arnold-portfolio/commit/7381de9f35096f6a822e086fc5fce0ba1a30f84a",
+     "author": "Arnold-RG"
+    },
+    {
+     "sha": "e4b56b9",
+     "message": "Remove public CV files and portfolio resume links",
+     "date": "2026-11-28T14:26:45Z",
+     "html_url": "https://github.com/Arnold-RG/arnold-portfolio/commit/e4b56b9c193d38f86ecc0ff8995677c719315cab",
+     "author": "Arnold-RG"
+    },
+    {
+     "sha": "2d5882d",
+     "message": "What's new: Point Arnova Group Agency portfolio links to the new repository and site.",
+     "date": "2026-11-24T20:15:37Z",
+     "html_url": "https://github.com/Arnold-RG/arnold-portfolio/commit/2d5882d6d1f937757480820310aa1ae53886d31d",
+     "author": "Arnold-RG"
+    },
+    {
+     "sha": "b57923f",
+     "message": "fix: update Vira links to Arnova Group Agency after repo rename",
+     "date": "2026-11-20T23:41:47Z",
+     "html_url": "https://github.com/Arnold-RG/arnold-portfolio/commit/b57923fc42ad1e8a72714de9d46f8fd320f7843e",
+     "author": "Arnold-RG"
+    }
+   ],
+   "issues": [],
+   "pulls": [
+    {
+     "number": 12,
+     "title": "chore(deps): bump actions/setup-python from 5 to 7",
+     "html_url": "https://github.com/Arnold-RG/arnold-portfolio/pull/12",
+     "created_at": "2026-12-01T01:46:11Z",
+     "draft": false,
+     "author": "automation"
+    },
+    {
+     "number": 11,
+     "title": "chore(deps): bump actions/setup-node from 4 to 7",
+     "html_url": "https://github.com/Arnold-RG/arnold-portfolio/pull/11",
+     "created_at": "2026-12-01T01:46:07Z",
+     "draft": false,
+     "author": "automation"
+    }
+   ],
+   "ci": {
+    "name": "Static website quality",
+    "status": "completed",
+    "conclusion": "success",
+    "html_url": "https://github.com/Arnold-RG/arnold-portfolio/actions/runs/47480791438",
+    "created_at": "2026-12-05T04:51:01Z",
+    "branch": "main"
+   },
+   "fetchedAt": "2026-12-05T15:43:40.941Z",
+   "schema": 2
+  },
+  "our-money-hub": {
+   "pushed_at": "2026-12-05T01:02:00Z",
+   "open_issues_count": 0,
+   "issues": [],
+   "pulls": [],
+   "commits": [
+    {
+     "sha": "8f94a13",
+     "message": "What's new: refreshed public project and rate snapshots",
+     "date": "2026-12-05T01:01:59Z",
+     "html_url": "https://github.com/Arnold-RG/our-money-hub/commit/8f94a13b6a52195113e31dd2efdc51dd7f774fbf",
+     "author": "automation"
+    },
+    {
+     "sha": "951ed6c",
+     "message": "What's new: refreshed public project and rate snapshots",
+     "date": "2026-12-04T14:57:53Z",
+     "html_url": "https://github.com/Arnold-RG/our-money-hub/commit/951ed6cb1659bf37f971b2468a29a4b0b1d88ea6",
+     "author": "automation"
+    },
+    {
+     "sha": "7365876",
+     "message": "What's new: refreshed public project and rate snapshots",
+     "date": "2026-12-04T01:10:44Z",
+     "html_url": "https://github.com/Arnold-RG/our-money-hub/commit/7365876144a594bd51d311c208877182c445f779",
+     "author": "automation"
+    },
+    {
+     "sha": "722d30e",
+     "message": "Merge pull request #1 from Arnold-RG/simple-redesign",
+     "date": "2026-12-02T22:44:26Z",
+     "html_url": "https://github.com/Arnold-RG/our-money-hub/commit/722d30ed44fb44d3d0ede615aa564fdaa5c44f5e",
+     "author": "Arnold-RG"
+    },
+    {
+     "sha": "cd21588",
+     "message": "What's new: GitHub projects show automated accounts as 'automation'",
+     "date": "2026-12-02T22:01:28Z",
+     "html_url": "https://github.com/Arnold-RG/our-money-hub/commit/cd21588c57f8d15cce703cc0e46bc3cde4ca12ad",
+     "author": "Arnold-RG"
+    }
+   ],
+   "ci": {
+    "name": "Refresh public snapshots",
+    "status": "in_progress",
+    "conclusion": null,
+    "html_url": "https://github.com/Arnold-RG/our-money-hub/actions/runs/47537851819",
+    "created_at": "2026-12-05T15:43:34Z",
+    "branch": "main"
+   },
+   "fetchedAt": "2026-12-05T15:43:40.941Z",
    "schema": 2
   },
   "hamwe": {
@@ -649,60 +772,7 @@
     "created_at": "2026-12-04T20:44:16Z",
     "branch": "dependabot/github_actions/actions/setup-node-6"
    },
-   "fetchedAt": "2026-12-05T01:01:43.147Z",
-   "schema": 2
-  },
-  "our-money-hub": {
-   "pushed_at": "2026-12-04T14:57:55Z",
-   "open_issues_count": 0,
-   "issues": [],
-   "pulls": [],
-   "commits": [
-    {
-     "sha": "951ed6c",
-     "message": "What's new: refreshed public project and rate snapshots",
-     "date": "2026-12-04T14:57:53Z",
-     "html_url": "https://github.com/Arnold-RG/our-money-hub/commit/951ed6cb1659bf37f971b2468a29a4b0b1d88ea6",
-     "author": "automation"
-    },
-    {
-     "sha": "7365876",
-     "message": "What's new: refreshed public project and rate snapshots",
-     "date": "2026-12-04T01:10:44Z",
-     "html_url": "https://github.com/Arnold-RG/our-money-hub/commit/7365876144a594bd51d311c208877182c445f779",
-     "author": "automation"
-    },
-    {
-     "sha": "722d30e",
-     "message": "Merge pull request #1 from Arnold-RG/simple-redesign",
-     "date": "2026-12-02T22:44:26Z",
-     "html_url": "https://github.com/Arnold-RG/our-money-hub/commit/722d30ed44fb44d3d0ede615aa564fdaa5c44f5e",
-     "author": "Arnold-RG"
-    },
-    {
-     "sha": "cd21588",
-     "message": "What's new: GitHub projects show automated accounts as 'automation'",
-     "date": "2026-12-02T22:01:28Z",
-     "html_url": "https://github.com/Arnold-RG/our-money-hub/commit/cd21588c57f8d15cce703cc0e46bc3cde4ca12ad",
-     "author": "Arnold-RG"
-    },
-    {
-     "sha": "31cff03",
-     "message": "What's new: Our Money Hub is now a simple static dashboard with sample data",
-     "date": "2026-12-02T21:57:44Z",
-     "html_url": "https://github.com/Arnold-RG/our-money-hub/commit/31cff031e0bfe303a8119d7525d94db8cc5c457d",
-     "author": "Arnold-RG"
-    }
-   ],
-   "ci": {
-    "name": "Refresh public snapshots",
-    "status": "in_progress",
-    "conclusion": null,
-    "html_url": "https://github.com/Arnold-RG/our-money-hub/actions/runs/47458562973",
-    "created_at": "2026-12-05T01:01:37Z",
-    "branch": "main"
-   },
-   "fetchedAt": "2026-12-05T01:01:43.147Z",
+   "fetchedAt": "2026-12-05T15:43:40.941Z",
    "schema": 2
   },
   "2daymovie": {
@@ -885,7 +955,7 @@
     "created_at": "2026-12-03T16:45:02Z",
     "branch": "dependabot/pip/yt-dlp-gte-2026.11.23"
    },
-   "fetchedAt": "2026-12-05T01:01:43.147Z",
+   "fetchedAt": "2026-12-05T15:43:40.941Z",
    "schema": 2
   },
   "peakwise": {
@@ -972,77 +1042,7 @@
     "created_at": "2026-12-01T22:54:21Z",
     "branch": "dependabot/github_actions/actions/setup-python-7"
    },
-   "fetchedAt": "2026-12-05T01:01:43.147Z",
-   "schema": 2
-  },
-  "arnold-portfolio": {
-   "pushed_at": "2026-12-01T01:46:10Z",
-   "open_issues_count": 2,
-   "commits": [
-    {
-     "sha": "e4b56b9",
-     "message": "Remove public CV files and portfolio resume links",
-     "date": "2026-11-28T14:26:45Z",
-     "html_url": "https://github.com/Arnold-RG/arnold-portfolio/commit/e4b56b9c193d38f86ecc0ff8995677c719315cab",
-     "author": "Arnold-RG"
-    },
-    {
-     "sha": "2d5882d",
-     "message": "What's new: Point Arnova Group Agency portfolio links to the new repository and site.",
-     "date": "2026-11-24T20:15:37Z",
-     "html_url": "https://github.com/Arnold-RG/arnold-portfolio/commit/2d5882d6d1f937757480820310aa1ae53886d31d",
-     "author": "Arnold-RG"
-    },
-    {
-     "sha": "b57923f",
-     "message": "fix: update Vira links to Arnova Group Agency after repo rename",
-     "date": "2026-11-20T23:41:47Z",
-     "html_url": "https://github.com/Arnold-RG/arnold-portfolio/commit/b57923fc42ad1e8a72714de9d46f8fd320f7843e",
-     "author": "Arnold-RG"
-    },
-    {
-     "sha": "64820b2",
-     "message": "design: polished responsive portfolio footer with projects, social and agency links",
-     "date": "2026-11-19T16:38:52Z",
-     "html_url": "https://github.com/Arnold-RG/arnold-portfolio/commit/64820b292f86630a2b3780210788d9bbff64457f",
-     "author": "Arnold-RG"
-    },
-    {
-     "sha": "8a8ff3b",
-     "message": "fix: rebuild skills as responsive cards and experience as readable full-width timeline",
-     "date": "2026-11-19T14:51:36Z",
-     "html_url": "https://github.com/Arnold-RG/arnold-portfolio/commit/8a8ff3bd579a64178f3e602c98a5237accc1115c",
-     "author": "Arnold-RG"
-    }
-   ],
-   "issues": [],
-   "pulls": [
-    {
-     "number": 12,
-     "title": "chore(deps): bump actions/setup-python from 5 to 7",
-     "html_url": "https://github.com/Arnold-RG/arnold-portfolio/pull/12",
-     "created_at": "2026-12-01T01:46:11Z",
-     "draft": false,
-     "author": "automation"
-    },
-    {
-     "number": 11,
-     "title": "chore(deps): bump actions/setup-node from 4 to 7",
-     "html_url": "https://github.com/Arnold-RG/arnold-portfolio/pull/11",
-     "created_at": "2026-12-01T01:46:07Z",
-     "draft": false,
-     "author": "automation"
-    }
-   ],
-   "ci": {
-    "name": "Static website quality",
-    "status": "completed",
-    "conclusion": "success",
-    "html_url": "https://github.com/Arnold-RG/arnold-portfolio/actions/runs/46555967615",
-    "created_at": "2026-12-01T01:46:18Z",
-    "branch": "dependabot/github_actions/actions/setup-python-7"
-   },
-   "fetchedAt": "2026-12-05T01:01:43.147Z",
+   "fetchedAt": "2026-12-05T15:43:40.941Z",
    "schema": 2
   },
   "STANS": {
@@ -1137,7 +1137,7 @@
     "created_at": "2026-11-30T20:54:42Z",
     "branch": "main"
    },
-   "fetchedAt": "2026-12-05T01:01:43.147Z",
+   "fetchedAt": "2026-12-05T15:43:40.941Z",
    "schema": 2
   },
   "vaultguard-linux": {
@@ -1169,7 +1169,7 @@
     "created_at": "2026-11-30T00:18:25Z",
     "branch": "main"
    },
-   "fetchedAt": "2026-12-05T01:01:43.147Z",
+   "fetchedAt": "2026-12-05T15:43:40.941Z",
    "schema": 2
   },
   "fileops-linux": {
@@ -1201,7 +1201,7 @@
     "created_at": "2026-11-30T00:17:48Z",
     "branch": "main"
    },
-   "fetchedAt": "2026-12-05T01:01:43.147Z",
+   "fetchedAt": "2026-12-05T15:43:40.941Z",
    "schema": 2
   },
   "arnova-group": {
@@ -1243,7 +1243,7 @@
     "created_at": "2026-11-30T07:10:11Z",
     "branch": "main"
    },
-   "fetchedAt": "2026-12-05T01:01:43.147Z",
+   "fetchedAt": "2026-12-05T15:43:40.941Z",
    "schema": 2
   },
   "elvora": {
@@ -1369,7 +1369,7 @@
     "created_at": "2026-11-21T12:02:40Z",
     "branch": "dependabot/github_actions/actions/upload-pages-artifact-5"
    },
-   "fetchedAt": "2026-12-05T01:01:43.147Z",
+   "fetchedAt": "2026-12-05T15:43:40.941Z",
    "schema": 2
   },
   "kingdom-life-krakow": {
@@ -1455,7 +1455,7 @@
     "created_at": "2026-11-20T01:00:23Z",
     "branch": "security/risk-based-controls-20261120"
    },
-   "fetchedAt": "2026-12-05T01:01:43.147Z",
+   "fetchedAt": "2026-12-05T15:43:40.941Z",
    "schema": 2
   },
   "log-analyzer": {
@@ -1518,7 +1518,7 @@
     "created_at": "2026-11-30T20:10:21Z",
     "branch": "main"
    },
-   "fetchedAt": "2026-12-05T01:01:43.147Z",
+   "fetchedAt": "2026-12-05T15:43:40.941Z",
    "schema": 2
   },
   "security-hardening-checker": {
@@ -1581,7 +1581,7 @@
     "created_at": "2026-11-30T01:19:15Z",
     "branch": "main"
    },
-   "fetchedAt": "2026-12-05T01:01:43.147Z",
+   "fetchedAt": "2026-12-05T15:43:40.941Z",
    "schema": 2
   },
   "network-monitor": {
@@ -1644,7 +1644,7 @@
     "created_at": "2026-11-30T09:55:03Z",
     "branch": "main"
    },
-   "fetchedAt": "2026-12-05T01:01:43.147Z",
+   "fetchedAt": "2026-12-05T15:43:40.941Z",
    "schema": 2
   },
   "port-scanner": {
@@ -1707,7 +1707,7 @@
     "created_at": "2026-11-30T23:46:19Z",
     "branch": "main"
    },
-   "fetchedAt": "2026-12-05T01:01:43.147Z",
+   "fetchedAt": "2026-12-05T15:43:40.941Z",
    "schema": 2
   },
   "network-scanner": {
@@ -1785,7 +1785,7 @@
     "created_at": "2026-11-30T10:56:42Z",
     "branch": "main"
    },
-   "fetchedAt": "2026-12-05T01:01:43.147Z",
+   "fetchedAt": "2026-12-05T15:43:40.941Z",
    "schema": 2
   },
   "Boutique-la-difference": {
@@ -2033,9 +2033,9 @@
    "fetchedAt": "2026-12-02T21:57:26.960Z"
   }
  },
- "listFetchedAt": "2026-12-05T01:01:43.147Z",
+ "listFetchedAt": "2026-12-05T15:43:40.941Z",
  "limited": {
-  "resetAt": "2026-12-05T01:45:24.000Z"
+  "resetAt": "2026-12-05T16:37:26.000Z"
  },
  "snapshot": true
 }
