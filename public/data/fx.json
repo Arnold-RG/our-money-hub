@@ -1,15 +1,15 @@
 {
  "base": "PLN",
  "rates": {
-  "RWF": 360.789475,
-  "USD": 0.243084,
-  "EUR": 0.224627,
-  "GBP": 0.187248
+  "RWF": 362.169337,
+  "USD": 0.245288,
+  "EUR": 0.225728,
+  "GBP": 0.188754
  },
  "source": "open.er-api.com",
  "sourceUrl": "https://www.exchangerate-api.com",
- "asOf": "2026-12-07T00:02:31.000Z",
- "fetchedAt": "2026-12-07T08:16:12.286Z",
+ "asOf": "2026-12-08T00:02:31.000Z",
+ "fetchedAt": "2026-12-08T02:02:06.280Z",
  "snapshot": true,
  "status": "snapshot"
 }
